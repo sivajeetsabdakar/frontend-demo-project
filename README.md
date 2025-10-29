@@ -2,8 +2,6 @@
 
 A modern, responsive web application built with Angular 18 for managing inventory, orders, and events. This frontend application provides an intuitive user interface with real-time data visualization, comprehensive notification systems, and secure authentication.
 
-![Application Overview](./docs/screenshots/app-overview.png)
-
 ## Table of Contents
 
 - [Features](#features)
