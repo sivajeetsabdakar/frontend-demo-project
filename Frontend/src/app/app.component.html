@@ -1,0 +1,77 @@
+<div class="app-container">
+  <app-notification></app-notification>
+  <!-- Header -->
+  <header class="app-header">
+    <div class="header-content">
+      <!-- Hamburger menu button for mobile -->
+      <button class="hamburger-menu" (click)="toggleMobileMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <h1>My Museum</h1>
+    </div>
+    
+    <!-- Desktop Navigation -->
+    <nav class="nav-links desktop-nav">
+      <a routerLink="/add-event" routerLinkActive="active" *ngIf="auth.isLoggedIn">Add Event</a>
+      <a routerLink="/events" routerLinkActive="active" *ngIf="auth.isLoggedIn">Events</a>
+      <a routerLink="/visualise" routerLinkActive="active" *ngIf="auth.isLoggedIn">Visualise</a>
+      <!-- <a routerLink="/product" routerLinkActive="active" *ngIf="auth.isLoggedIn">Products</a>
+      <a routerLink="/order" routerLinkActive="active" *ngIf="auth.isLoggedIn">Orders</a> -->
+      <a routerLink="/register" routerLinkActive="active" *ngIf="!auth.isLoggedIn">Register</a>
+      <a routerLink="/auth/login" routerLinkActive="active" *ngIf="!auth.isLoggedIn">Login</a>
+      <a href="#" (click)="logout()" *ngIf="auth.isLoggedIn">Logout</a>
+      
+      <!-- AI Analysis Loading Indicator -->
+      <div class="ai-analysis-status" *ngIf="isAiAnalysisLoading">
+        <div class="loading-spinner"></div>
+        <span class="loading-text">AI Analysis...</span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Menu -->
+  <div class="mobile-menu-overlay" (click)="closeMobileMenu()" [class.active]="isMobileMenuOpen"></div>
+  <nav class="mobile-nav" [class.active]="isMobileMenuOpen">
+    <div class="mobile-nav-header">
+      <h3>Menu</h3>
+      <button class="close-menu" (click)="closeMobileMenu()">×</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a routerLink="/add-event" routerLinkActive="active" (click)="closeMobileMenu()" *ngIf="auth.isLoggedIn">Add Event</a>
+      <a routerLink="/events" routerLinkActive="active" (click)="closeMobileMenu()" *ngIf="auth.isLoggedIn">Events</a>
+      <a routerLink="/visualise" routerLinkActive="active" (click)="closeMobileMenu()" *ngIf="auth.isLoggedIn">Visualise</a>
+      <!-- <a routerLink="/product" routerLinkActive="active" (click)="closeMobileMenu()" *ngIf="auth.isLoggedIn">Products</a>
+      <a routerLink="/order" routerLinkActive="active" (click)="closeMobileMenu()" *ngIf="auth.isLoggedIn">Orders</a> -->
+      <a routerLink="/register" routerLinkActive="active" (click)="closeMobileMenu()" *ngIf="!auth.isLoggedIn">Register</a>
+      <a routerLink="/auth/login" routerLinkActive="active" (click)="closeMobileMenu()" *ngIf="!auth.isLoggedIn">Login</a>
+      <a href="#" (click)="logout(); closeMobileMenu()" *ngIf="auth.isLoggedIn">Logout</a>
+    </div>
+  </nav>
+
+  <!-- 
+  <div style="margin: 1rem 0; display: flex; gap: 1rem; justify-content: flex-end;">
+    <button (click)="showNotification('This is a success!', 'success')">Show Success</button>
+    <button (click)="showNotification('Something went wrong!', 'error')">Show Error</button>
+    <button (click)="showNotification('Be careful!', 'warning')">Show Warning</button>
+    <button (click)="showNotification('Attention needed!', 'attention')">Show Attention</button>
+  </div> -->
+
+  <!-- Main content wrapper -->
+  <div class="main-content" *ngIf="!isLoginPage">
+    <router-outlet></router-outlet>
+  </div>
+  <router-outlet *ngIf="isLoginPage"></router-outlet>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="footer-links">
+      <a href="#">About</a>
+      <a href="#">Help</a>
+      <a href="#">Contact</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+    <p class="copyright">© 2025 Computelib. All rights reserved.</p>
+  </footer>
+</div>

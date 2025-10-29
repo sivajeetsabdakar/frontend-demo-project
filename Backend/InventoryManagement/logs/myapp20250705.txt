@@ -1,0 +1,788 @@
+2025-07-05 21:34:30.405 +05:30 [INF] User profile is available. Using 'C:\Users\SharadTripathi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-05 21:34:30.859 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-05 21:34:30.864 +05:30 [INF] Hosting environment: Development
+2025-07-05 21:34:30.868 +05:30 [INF] Content root path: C:\Sharad\Download\InventoryManagement Backend\InventoryManagement
+2025-07-05 21:34:30.887 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/swagger - null null
+2025-07-05 21:34:31.123 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/swagger/index.html - null null
+2025-07-05 21:34:31.129 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/swagger - 301 null null 250.5748ms
+2025-07-05 21:34:31.183 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/swagger/index.html - 200 null text/html;charset=utf-8 60.4965ms
+2025-07-05 21:34:31.191 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/swagger/swagger-ui.css - null null
+2025-07-05 21:34:31.190 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/swagger/swagger-ui-bundle.js - null null
+2025-07-05 21:34:31.195 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/_vs/browserLink - null null
+2025-07-05 21:34:31.199 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-05 21:34:31.202 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/swagger/swagger-ui-standalone-preset.js - null null
+2025-07-05 21:34:31.206 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 6.8838ms
+2025-07-05 21:34:31.232 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-07-05 21:34:31.232 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-07-05 21:34:31.232 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-07-05 21:34:31.241 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/swagger/swagger-ui.css - 200 152034 text/css 49.6962ms
+2025-07-05 21:34:31.241 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 39.477ms
+2025-07-05 21:34:31.264 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 73.8173ms
+2025-07-05 21:34:31.267 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/_vs/browserLink - 200 null text/javascript; charset=UTF-8 71.6565ms
+2025-07-05 21:34:31.403 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/swagger/v1/swagger.json - null null
+2025-07-05 21:34:31.411 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.2045ms
+2025-07-05 21:34:31.414 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/swagger/favicon-32x32.png - null null
+2025-07-05 21:34:31.415 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-07-05 21:34:31.415 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/swagger/favicon-32x32.png - 200 628 image/png 1.0798ms
+2025-07-05 21:34:45.978 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/auth/login - null null
+2025-07-05 21:34:45.984 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:34:45.986 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/auth/login - 204 null null 7.5687ms
+2025-07-05 21:34:45.987 +05:30 [INF] Request starting HTTP/2 POST https://localhost:44372/api/auth/login - application/json 39
+2025-07-05 21:34:45.988 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:34:46.087 +05:30 [INF] Handling POST request for /api/auth/login
+2025-07-05 21:34:46.088 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-07-05 21:34:46.108 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(InventoryManagement.Models.LoginModel) on controller InventoryManagement.Controllers.AuthController (InventoryManagement).
+2025-07-05 21:34:46.173 +05:30 [INF] Generated JWT for user: admin
+2025-07-05 21:34:46.176 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-07-05 21:34:46.181 +05:30 [INF] Executed action InventoryManagement.Controllers.AuthController.Login (InventoryManagement) in 70.1253ms
+2025-07-05 21:34:46.181 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-07-05 21:34:46.184 +05:30 [INF] Completed POST request for /api/auth/login
+2025-07-05 21:34:46.184 +05:30 [INF] Request finished HTTP/2 POST https://localhost:44372/api/auth/login - 200 null application/json; charset=utf-8 197.1577ms
+2025-07-05 21:34:46.204 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/products - null null
+2025-07-05 21:34:46.205 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:34:46.205 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/products - 204 null null 1.6318ms
+2025-07-05 21:34:46.207 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/products - null null
+2025-07-05 21:34:46.207 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:34:46.257 +05:30 [INF] Handling GET request for /api/products
+2025-07-05 21:34:46.257 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 21:34:46.262 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-07-05 21:34:46.268 +05:30 [INF] Received request to get all products.
+2025-07-05 21:34:46.271 +05:30 [INF] Fetching all products.
+2025-07-05 21:34:46.275 +05:30 [INF] Fetching all products.
+2025-07-05 21:34:46.278 +05:30 [INF] Fetched 3 products.
+2025-07-05 21:34:46.281 +05:30 [INF] Successfully retrieved 3 products.
+2025-07-05 21:34:46.281 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 21:34:46.284 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 21.1878ms
+2025-07-05 21:34:46.284 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 21:34:46.287 +05:30 [INF] Completed GET request for /api/products
+2025-07-05 21:34:46.287 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/products - 200 null application/json; charset=utf-8 80.3851ms
+2025-07-05 21:34:59.186 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/products - null null
+2025-07-05 21:34:59.186 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/orders - null null
+2025-07-05 21:34:59.186 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:34:59.186 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:34:59.187 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/products - 204 null null 1.27ms
+2025-07-05 21:34:59.187 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/orders - 204 null null 1.0774ms
+2025-07-05 21:34:59.189 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/orders - null null
+2025-07-05 21:34:59.189 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/products - null null
+2025-07-05 21:34:59.189 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:34:59.189 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:34:59.196 +05:30 [INF] Handling GET request for /api/orders
+2025-07-05 21:34:59.197 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 21:34:59.200 +05:30 [INF] Handling GET request for /api/products
+2025-07-05 21:34:59.200 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 21:34:59.200 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-07-05 21:34:59.204 +05:30 [INF] Received request to get all products.
+2025-07-05 21:34:59.207 +05:30 [INF] Fetching all products.
+2025-07-05 21:34:59.209 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-07-05 21:34:59.210 +05:30 [INF] Fetching all products.
+2025-07-05 21:34:59.213 +05:30 [INF] Fetched 3 products.
+2025-07-05 21:34:59.216 +05:30 [INF] Successfully retrieved 3 products.
+2025-07-05 21:34:59.216 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 21:34:59.217 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 16.6597ms
+2025-07-05 21:34:59.217 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 21:34:59.220 +05:30 [INF] Completed GET request for /api/products
+2025-07-05 21:34:59.221 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/products - 200 null application/json; charset=utf-8 32.0035ms
+2025-07-05 21:34:59.224 +05:30 [INF] Received request to get all orders.
+2025-07-05 21:34:59.227 +05:30 [INF] Fetching all orders.
+2025-07-05 21:34:59.231 +05:30 [INF] Fetching all orders.
+2025-07-05 21:34:59.234 +05:30 [INF] Fetched 3 orders.
+2025-07-05 21:34:59.237 +05:30 [INF] Successfully retrieved 3 orders.
+2025-07-05 21:34:59.237 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 21:34:59.248 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 38.9385ms
+2025-07-05 21:34:59.248 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 21:34:59.251 +05:30 [INF] Completed GET request for /api/orders
+2025-07-05 21:34:59.251 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/orders - 200 null application/json; charset=utf-8 62.5478ms
+2025-07-05 21:35:00.569 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/products - null null
+2025-07-05 21:35:00.570 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:35:00.574 +05:30 [INF] Handling GET request for /api/products
+2025-07-05 21:35:00.574 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 21:35:00.574 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-07-05 21:35:00.578 +05:30 [INF] Received request to get all products.
+2025-07-05 21:35:00.581 +05:30 [INF] Fetching all products.
+2025-07-05 21:35:00.584 +05:30 [INF] Fetching all products.
+2025-07-05 21:35:00.587 +05:30 [INF] Fetched 3 products.
+2025-07-05 21:35:00.589 +05:30 [INF] Successfully retrieved 3 products.
+2025-07-05 21:35:00.590 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 21:35:00.591 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 16.5351ms
+2025-07-05 21:35:00.591 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 21:35:00.594 +05:30 [INF] Completed GET request for /api/products
+2025-07-05 21:35:00.594 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/products - 200 null application/json; charset=utf-8 24.6422ms
+2025-07-05 21:35:01.913 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/products - null null
+2025-07-05 21:35:01.913 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:35:01.914 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/orders - null null
+2025-07-05 21:35:01.914 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:35:01.918 +05:30 [INF] Handling GET request for /api/products
+2025-07-05 21:35:01.919 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 21:35:01.919 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-07-05 21:35:01.921 +05:30 [INF] Handling GET request for /api/orders
+2025-07-05 21:35:01.922 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 21:35:01.922 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-07-05 21:35:01.924 +05:30 [INF] Received request to get all products.
+2025-07-05 21:35:01.927 +05:30 [INF] Fetching all products.
+2025-07-05 21:35:01.929 +05:30 [INF] Received request to get all orders.
+2025-07-05 21:35:01.933 +05:30 [INF] Fetching all products.
+2025-07-05 21:35:01.936 +05:30 [INF] Fetching all orders.
+2025-07-05 21:35:01.939 +05:30 [INF] Fetched 3 products.
+2025-07-05 21:35:01.941 +05:30 [INF] Fetching all orders.
+2025-07-05 21:35:01.944 +05:30 [INF] Successfully retrieved 3 products.
+2025-07-05 21:35:01.946 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 21:35:01.947 +05:30 [INF] Fetched 3 orders.
+2025-07-05 21:35:01.949 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 29.3037ms
+2025-07-05 21:35:01.949 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 21:35:01.950 +05:30 [INF] Successfully retrieved 3 orders.
+2025-07-05 21:35:01.952 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 21:35:01.954 +05:30 [INF] Completed GET request for /api/products
+2025-07-05 21:35:01.954 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/products - 200 null application/json; charset=utf-8 41.0874ms
+2025-07-05 21:35:01.954 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 31.7475ms
+2025-07-05 21:35:01.954 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 21:35:01.957 +05:30 [INF] Completed GET request for /api/orders
+2025-07-05 21:35:01.958 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/orders - 200 null application/json; charset=utf-8 44.6595ms
+2025-07-05 21:35:12.799 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/orders/cancel/23423 - null null
+2025-07-05 21:35:12.799 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:35:12.800 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/orders/cancel/23423 - 204 null null 0.961ms
+2025-07-05 21:35:12.801 +05:30 [INF] Request starting HTTP/2 DELETE https://localhost:44372/api/orders/cancel/23423 - null null
+2025-07-05 21:35:12.801 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:35:12.804 +05:30 [INF] Handling DELETE request for /api/orders/cancel/23423
+2025-07-05 21:35:12.805 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement)'
+2025-07-05 21:35:12.809 +05:30 [INF] Route matched with {action = "CancelOrder", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CancelOrder(Int32) on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-07-05 21:35:12.815 +05:30 [INF] Received request to cancel order with ID 23423.
+2025-07-05 21:35:12.819 +05:30 [INF] Starting to cancel order with ID 23423.
+2025-07-05 21:35:12.825 +05:30 [WRN] Order with ID 23423 cannot be canceled because it does not exist or has already been fulfilled.
+2025-07-05 21:35:12.829 +05:30 [WRN] Failed to cancel order with ID 23423: Order cannot be canceled because it does not exist or has already been fulfilled.
+2025-07-05 21:35:12.829 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2025-07-05 21:35:12.830 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement) in 21.4925ms
+2025-07-05 21:35:12.830 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement)'
+2025-07-05 21:35:12.833 +05:30 [INF] Completed DELETE request for /api/orders/cancel/23423
+2025-07-05 21:35:12.833 +05:30 [INF] Request finished HTTP/2 DELETE https://localhost:44372/api/orders/cancel/23423 - 400 null text/plain; charset=utf-8 32.1682ms
+2025-07-05 21:35:26.919 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/products - null null
+2025-07-05 21:35:26.919 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:35:26.919 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/products - 204 null null 0.8312ms
+2025-07-05 21:35:26.921 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/products - null null
+2025-07-05 21:35:26.921 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:35:26.924 +05:30 [INF] Handling GET request for /api/products
+2025-07-05 21:35:26.924 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 21:35:26.924 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-07-05 21:35:26.927 +05:30 [INF] Received request to get all products.
+2025-07-05 21:35:26.930 +05:30 [INF] Fetching all products.
+2025-07-05 21:35:26.933 +05:30 [INF] Fetching all products.
+2025-07-05 21:35:26.936 +05:30 [INF] Fetched 3 products.
+2025-07-05 21:35:26.939 +05:30 [INF] Successfully retrieved 3 products.
+2025-07-05 21:35:26.939 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 21:35:26.940 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 15.808ms
+2025-07-05 21:35:26.940 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 21:35:26.943 +05:30 [INF] Completed GET request for /api/products
+2025-07-05 21:35:26.943 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/products - 200 null application/json; charset=utf-8 22.7884ms
+2025-07-05 21:35:35.044 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/orders - null null
+2025-07-05 21:35:35.044 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/products - null null
+2025-07-05 21:35:35.044 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:35:35.044 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:35:35.044 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/orders - 204 null null 0.5922ms
+2025-07-05 21:35:35.044 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/products - 204 null null 0.5923ms
+2025-07-05 21:35:35.046 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/orders - null null
+2025-07-05 21:35:35.046 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/products - null null
+2025-07-05 21:35:35.047 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:35:35.047 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:35:35.050 +05:30 [INF] Handling GET request for /api/products
+2025-07-05 21:35:35.052 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 21:35:35.052 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-07-05 21:35:35.053 +05:30 [INF] Handling GET request for /api/orders
+2025-07-05 21:35:35.053 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 21:35:35.053 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-07-05 21:35:35.058 +05:30 [INF] Received request to get all products.
+2025-07-05 21:35:35.059 +05:30 [INF] Received request to get all orders.
+2025-07-05 21:35:35.062 +05:30 [INF] Fetching all products.
+2025-07-05 21:35:35.065 +05:30 [INF] Fetching all orders.
+2025-07-05 21:35:35.068 +05:30 [INF] Fetching all products.
+2025-07-05 21:35:35.071 +05:30 [INF] Fetching all orders.
+2025-07-05 21:35:35.074 +05:30 [INF] Fetched 3 products.
+2025-07-05 21:35:35.076 +05:30 [INF] Fetched 3 orders.
+2025-07-05 21:35:35.079 +05:30 [INF] Successfully retrieved 3 products.
+2025-07-05 21:35:35.081 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 21:35:35.082 +05:30 [INF] Successfully retrieved 3 orders.
+2025-07-05 21:35:35.082 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 21:35:35.083 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 31.086ms
+2025-07-05 21:35:35.083 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 29.9622ms
+2025-07-05 21:35:35.083 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 21:35:35.083 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 21:35:35.087 +05:30 [INF] Completed GET request for /api/products
+2025-07-05 21:35:35.088 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/products - 200 null application/json; charset=utf-8 41.7101ms
+2025-07-05 21:35:35.089 +05:30 [INF] Completed GET request for /api/orders
+2025-07-05 21:35:35.089 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/orders - 200 null application/json; charset=utf-8 43.1431ms
+2025-07-05 21:35:42.318 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/products - null null
+2025-07-05 21:35:42.318 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/orders - null null
+2025-07-05 21:35:42.318 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:35:42.318 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:35:42.319 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/products - 204 null null 1.034ms
+2025-07-05 21:35:42.319 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/orders - 204 null null 0.6562ms
+2025-07-05 21:35:42.320 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/orders - null null
+2025-07-05 21:35:42.320 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/products - null null
+2025-07-05 21:35:42.320 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:35:42.320 +05:30 [INF] CORS policy execution successful.
+2025-07-05 21:35:42.324 +05:30 [INF] Handling GET request for /api/orders
+2025-07-05 21:35:42.325 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 21:35:42.325 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-07-05 21:35:42.326 +05:30 [INF] Handling GET request for /api/products
+2025-07-05 21:35:42.328 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 21:35:42.328 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-07-05 21:35:42.329 +05:30 [INF] Received request to get all orders.
+2025-07-05 21:35:42.332 +05:30 [INF] Received request to get all products.
+2025-07-05 21:35:42.335 +05:30 [INF] Fetching all orders.
+2025-07-05 21:35:42.337 +05:30 [INF] Fetching all products.
+2025-07-05 21:35:42.340 +05:30 [INF] Fetching all orders.
+2025-07-05 21:35:42.342 +05:30 [INF] Fetching all products.
+2025-07-05 21:35:42.345 +05:30 [INF] Fetched 3 orders.
+2025-07-05 21:35:42.348 +05:30 [INF] Fetched 3 products.
+2025-07-05 21:35:42.352 +05:30 [INF] Successfully retrieved 3 orders.
+2025-07-05 21:35:42.352 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 21:35:42.353 +05:30 [INF] Successfully retrieved 3 products.
+2025-07-05 21:35:42.353 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 21:35:42.354 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 25.8196ms
+2025-07-05 21:35:42.354 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 21:35:42.354 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 28.7257ms
+2025-07-05 21:35:42.355 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 21:35:42.356 +05:30 [INF] Completed GET request for /api/products
+2025-07-05 21:35:42.358 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/products - 200 null application/json; charset=utf-8 37.8296ms
+2025-07-05 21:35:42.359 +05:30 [INF] Completed GET request for /api/orders
+2025-07-05 21:35:42.359 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/orders - 200 null application/json; charset=utf-8 39.1279ms
+2025-07-05 22:06:11.174 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/orders - null null
+2025-07-05 22:06:11.177 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:06:11.177 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/products - null null
+2025-07-05 22:06:11.177 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:06:11.179 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/orders - 204 null null 8.7692ms
+2025-07-05 22:06:11.179 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/products - 204 null null 1.9254ms
+2025-07-05 22:06:11.182 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/products - null null
+2025-07-05 22:06:11.182 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/orders - null null
+2025-07-05 22:06:11.183 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:06:11.183 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:06:11.188 +05:30 [INF] Handling GET request for /api/orders
+2025-07-05 22:06:11.189 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 22:06:11.189 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-07-05 22:06:11.190 +05:30 [INF] Handling GET request for /api/products
+2025-07-05 22:06:11.191 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 22:06:11.192 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-07-05 22:06:11.193 +05:30 [INF] Received request to get all orders.
+2025-07-05 22:06:11.195 +05:30 [INF] Received request to get all products.
+2025-07-05 22:06:11.198 +05:30 [INF] Fetching all orders.
+2025-07-05 22:06:11.200 +05:30 [INF] Fetching all products.
+2025-07-05 22:06:11.203 +05:30 [INF] Fetching all orders.
+2025-07-05 22:06:11.205 +05:30 [INF] Fetching all products.
+2025-07-05 22:06:11.208 +05:30 [INF] Fetched 3 orders.
+2025-07-05 22:06:11.211 +05:30 [INF] Fetched 3 products.
+2025-07-05 22:06:11.213 +05:30 [INF] Successfully retrieved 3 orders.
+2025-07-05 22:06:11.215 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 22:06:11.216 +05:30 [INF] Successfully retrieved 3 products.
+2025-07-05 22:06:11.216 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 22:06:11.216 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 26.8402ms
+2025-07-05 22:06:11.216 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 22:06:11.218 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 26.1681ms
+2025-07-05 22:06:11.218 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 22:06:11.219 +05:30 [INF] Completed GET request for /api/orders
+2025-07-05 22:06:11.220 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/orders - 200 null application/json; charset=utf-8 38.0777ms
+2025-07-05 22:06:11.222 +05:30 [INF] Completed GET request for /api/products
+2025-07-05 22:06:11.222 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/products - 200 null application/json; charset=utf-8 39.4351ms
+2025-07-05 22:08:04.387 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/products - null null
+2025-07-05 22:08:04.390 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:08:04.390 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/products - 204 null null 3.8034ms
+2025-07-05 22:08:04.393 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/products - null null
+2025-07-05 22:08:04.394 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/orders - null null
+2025-07-05 22:08:04.394 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:08:04.394 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:08:04.395 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/orders - 204 null null 1.4763ms
+2025-07-05 22:08:04.398 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/orders - null null
+2025-07-05 22:08:04.398 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:08:04.403 +05:30 [INF] Handling GET request for /api/products
+2025-07-05 22:08:04.404 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 22:08:04.405 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-07-05 22:08:04.406 +05:30 [INF] Handling GET request for /api/orders
+2025-07-05 22:08:04.407 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 22:08:04.407 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-07-05 22:08:04.408 +05:30 [INF] Received request to get all products.
+2025-07-05 22:08:04.411 +05:30 [INF] Received request to get all orders.
+2025-07-05 22:08:04.413 +05:30 [INF] Fetching all products.
+2025-07-05 22:08:04.416 +05:30 [INF] Fetching all orders.
+2025-07-05 22:08:04.418 +05:30 [INF] Fetching all products.
+2025-07-05 22:08:04.421 +05:30 [INF] Fetching all orders.
+2025-07-05 22:08:04.423 +05:30 [INF] Fetched 3 products.
+2025-07-05 22:08:04.425 +05:30 [INF] Fetched 3 orders.
+2025-07-05 22:08:04.428 +05:30 [INF] Successfully retrieved 3 products.
+2025-07-05 22:08:04.429 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 22:08:04.430 +05:30 [INF] Successfully retrieved 3 orders.
+2025-07-05 22:08:04.431 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 22:08:04.431 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 26.1629ms
+2025-07-05 22:08:04.431 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 22:08:04.433 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 25.5404ms
+2025-07-05 22:08:04.433 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 22:08:04.434 +05:30 [INF] Completed GET request for /api/products
+2025-07-05 22:08:04.435 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/products - 200 null application/json; charset=utf-8 42.1485ms
+2025-07-05 22:08:04.436 +05:30 [INF] Completed GET request for /api/orders
+2025-07-05 22:08:04.436 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/orders - 200 null application/json; charset=utf-8 37.7352ms
+2025-07-05 22:08:38.400 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/products - null null
+2025-07-05 22:08:38.404 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:08:38.404 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/products - 204 null null 4.3545ms
+2025-07-05 22:08:38.407 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/products - null null
+2025-07-05 22:08:38.407 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:08:38.407 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/orders - null null
+2025-07-05 22:08:38.408 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:08:38.409 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/orders - 204 null null 1.8681ms
+2025-07-05 22:08:38.411 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/orders - null null
+2025-07-05 22:08:38.413 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:08:38.417 +05:30 [INF] Handling GET request for /api/products
+2025-07-05 22:08:38.419 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 22:08:38.419 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-07-05 22:08:38.420 +05:30 [INF] Handling GET request for /api/orders
+2025-07-05 22:08:38.421 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 22:08:38.421 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-07-05 22:08:38.422 +05:30 [INF] Received request to get all products.
+2025-07-05 22:08:38.425 +05:30 [INF] Received request to get all orders.
+2025-07-05 22:08:38.427 +05:30 [INF] Fetching all products.
+2025-07-05 22:08:38.430 +05:30 [INF] Fetching all orders.
+2025-07-05 22:08:38.433 +05:30 [INF] Fetching all products.
+2025-07-05 22:08:38.435 +05:30 [INF] Fetching all orders.
+2025-07-05 22:08:38.438 +05:30 [INF] Fetched 3 products.
+2025-07-05 22:08:38.440 +05:30 [INF] Fetched 3 orders.
+2025-07-05 22:08:38.443 +05:30 [INF] Successfully retrieved 3 products.
+2025-07-05 22:08:38.444 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 22:08:38.445 +05:30 [INF] Successfully retrieved 3 orders.
+2025-07-05 22:08:38.446 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 22:08:38.446 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 27.1459ms
+2025-07-05 22:08:38.446 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 22:08:38.448 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 26.4822ms
+2025-07-05 22:08:38.448 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 22:08:38.449 +05:30 [INF] Completed GET request for /api/products
+2025-07-05 22:08:38.450 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/products - 200 null application/json; charset=utf-8 43.9267ms
+2025-07-05 22:08:38.451 +05:30 [INF] Completed GET request for /api/orders
+2025-07-05 22:08:38.452 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/orders - 200 null application/json; charset=utf-8 40.5243ms
+2025-07-05 22:08:55.309 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/orders - null null
+2025-07-05 22:08:55.309 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/products - null null
+2025-07-05 22:08:55.310 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:08:55.310 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:08:55.310 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/orders - 204 null null 1.014ms
+2025-07-05 22:08:55.310 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/products - 204 null null 1.0222ms
+2025-07-05 22:08:55.312 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/products - null null
+2025-07-05 22:08:55.312 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:08:55.312 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/orders - null null
+2025-07-05 22:08:55.313 +05:30 [INF] CORS policy execution successful.
+2025-07-05 22:08:55.316 +05:30 [INF] Handling GET request for /api/products
+2025-07-05 22:08:55.318 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 22:08:55.318 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-07-05 22:08:55.319 +05:30 [INF] Handling GET request for /api/orders
+2025-07-05 22:08:55.320 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 22:08:55.321 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-07-05 22:08:55.322 +05:30 [INF] Received request to get all products.
+2025-07-05 22:08:55.325 +05:30 [INF] Received request to get all orders.
+2025-07-05 22:08:55.327 +05:30 [INF] Fetching all products.
+2025-07-05 22:08:55.330 +05:30 [INF] Fetching all orders.
+2025-07-05 22:08:55.333 +05:30 [INF] Fetching all products.
+2025-07-05 22:08:55.335 +05:30 [INF] Fetching all orders.
+2025-07-05 22:08:55.338 +05:30 [INF] Fetched 3 products.
+2025-07-05 22:08:55.341 +05:30 [INF] Fetched 3 orders.
+2025-07-05 22:08:55.344 +05:30 [INF] Successfully retrieved 3 products.
+2025-07-05 22:08:55.345 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 22:08:55.346 +05:30 [INF] Successfully retrieved 3 orders.
+2025-07-05 22:08:55.347 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 22:08:55.347 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 29.1701ms
+2025-07-05 22:08:55.347 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-07-05 22:08:55.347 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 26.5892ms
+2025-07-05 22:08:55.347 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 22:08:55.350 +05:30 [INF] Completed GET request for /api/products
+2025-07-05 22:08:55.351 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/products - 200 null application/json; charset=utf-8 39.3006ms
+2025-07-05 22:08:55.353 +05:30 [INF] Completed GET request for /api/orders
+2025-07-05 22:08:55.353 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/orders - 200 null application/json; charset=utf-8 40.4343ms
+2025-07-05 23:14:47.921 +05:30 [INF] User profile is available. Using 'C:\Users\SharadTripathi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-05 23:14:48.138 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/swagger/index.html - null null
+2025-07-05 23:14:48.195 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-05 23:14:48.199 +05:30 [INF] Hosting environment: Development
+2025-07-05 23:14:48.202 +05:30 [INF] Content root path: C:\Sharad\Download\InventoryManagement Backend\InventoryManagement
+2025-07-05 23:14:48.355 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/swagger/index.html - 200 null text/html;charset=utf-8 224.0822ms
+2025-07-05 23:14:48.358 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-05 23:14:48.359 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/_vs/browserLink - null null
+2025-07-05 23:14:48.365 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 5.2411ms
+2025-07-05 23:14:48.406 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/_vs/browserLink - 200 null text/javascript; charset=UTF-8 47.8082ms
+2025-07-05 23:14:48.568 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/swagger/v1/swagger.json - null null
+2025-07-05 23:14:48.582 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.6534ms
+2025-07-05 23:15:00.312 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/orders - null null
+2025-07-05 23:15:00.395 +05:30 [INF] Handling GET request for /api/orders
+2025-07-05 23:15:00.396 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 23:15:00.417 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-07-05 23:15:00.425 +05:30 [INF] Received request to get all orders.
+2025-07-05 23:15:00.428 +05:30 [INF] Fetching all orders.
+2025-07-05 23:15:00.432 +05:30 [INF] Fetching all orders.
+2025-07-05 23:15:00.436 +05:30 [INF] Fetched 3 orders.
+2025-07-05 23:15:00.438 +05:30 [INF] Successfully retrieved 3 orders.
+2025-07-05 23:15:00.444 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-07-05 23:15:00.459 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 37.745ms
+2025-07-05 23:15:00.459 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-07-05 23:15:00.462 +05:30 [INF] Completed GET request for /api/orders
+2025-07-05 23:15:00.462 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/orders - 200 null application/json; charset=utf-8 150.8069ms
+2025-07-05 23:18:35.736 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events/getevents - null null
+2025-07-05 23:18:35.777 +05:30 [INF] Handling GET request for /api/events/getevents
+2025-07-05 23:18:35.784 +05:30 [INF] Completed GET request for /api/events/getevents
+2025-07-05 23:18:35.788 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events/getevents - 404 null null 52.2441ms
+2025-07-05 23:18:35.788 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44372/api/events/getevents, Response status code: 404
+2025-07-05 23:22:35.607 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/events/GetEvents - null null
+2025-07-05 23:22:35.639 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:22:35.641 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/events/GetEvents - 204 null null 34.0445ms
+2025-07-05 23:22:35.642 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events/GetEvents - null null
+2025-07-05 23:22:35.643 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:22:35.727 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:52:35 PM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-07-05 23:22:35.831 +05:30 [ERR] Authentication failed: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:52:35 PM'.
+2025-07-05 23:22:35.832 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:52:35 PM'.
+2025-07-05 23:22:35.835 +05:30 [INF] Handling GET request for /api/events/GetEvents
+2025-07-05 23:22:35.838 +05:30 [INF] Completed GET request for /api/events/GetEvents
+2025-07-05 23:22:35.839 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events/GetEvents - 404 null null 196.2512ms
+2025-07-05 23:22:35.839 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44372/api/events/GetEvents, Response status code: 404
+2025-07-05 23:23:19.115 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/events/GetEvents - null null
+2025-07-05 23:23:19.118 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:23:19.119 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/events/GetEvents - 204 null null 8.9804ms
+2025-07-05 23:23:19.126 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events/GetEvents - null null
+2025-07-05 23:23:19.126 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:23:19.128 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:53:19 PM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-07-05 23:23:19.128 +05:30 [ERR] Authentication failed: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:53:19 PM'.
+2025-07-05 23:23:19.128 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:53:19 PM'.
+2025-07-05 23:23:19.131 +05:30 [INF] Handling GET request for /api/events/GetEvents
+2025-07-05 23:23:19.134 +05:30 [INF] Completed GET request for /api/events/GetEvents
+2025-07-05 23:23:19.135 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events/GetEvents - 404 null null 9.368ms
+2025-07-05 23:23:19.135 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44372/api/events/GetEvents, Response status code: 404
+2025-07-05 23:23:21.256 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events/GetEvents - null null
+2025-07-05 23:23:21.257 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:23:21.258 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:53:21 PM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-07-05 23:23:21.258 +05:30 [ERR] Authentication failed: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:53:21 PM'.
+2025-07-05 23:23:21.258 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:53:21 PM'.
+2025-07-05 23:23:21.264 +05:30 [INF] Handling GET request for /api/events/GetEvents
+2025-07-05 23:23:21.266 +05:30 [INF] Completed GET request for /api/events/GetEvents
+2025-07-05 23:23:21.267 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events/GetEvents - 404 null null 10.5182ms
+2025-07-05 23:23:21.267 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44372/api/events/GetEvents, Response status code: 404
+2025-07-05 23:23:50.983 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events/GetEvents - null null
+2025-07-05 23:23:51.017 +05:30 [INF] Handling GET request for /api/events/GetEvents
+2025-07-05 23:23:51.023 +05:30 [INF] Completed GET request for /api/events/GetEvents
+2025-07-05 23:23:51.023 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events/GetEvents - 404 null null 40.2056ms
+2025-07-05 23:23:51.024 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44372/api/events/GetEvents, Response status code: 404
+2025-07-05 23:24:46.431 +05:30 [INF] User profile is available. Using 'C:\Users\SharadTripathi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-05 23:24:46.643 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/swagger/index.html - null null
+2025-07-05 23:24:46.691 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-05 23:24:46.696 +05:30 [INF] Hosting environment: Development
+2025-07-05 23:24:46.699 +05:30 [INF] Content root path: C:\Sharad\Download\InventoryManagement Backend\InventoryManagement
+2025-07-05 23:24:46.854 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-05 23:24:46.855 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/_vs/browserLink - null null
+2025-07-05 23:24:46.856 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/swagger/index.html - 200 null text/html;charset=utf-8 221.0647ms
+2025-07-05 23:24:46.860 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 5.5975ms
+2025-07-05 23:24:46.900 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.8807ms
+2025-07-05 23:24:46.935 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/swagger/v1/swagger.json - null null
+2025-07-05 23:24:46.943 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.1565ms
+2025-07-05 23:24:56.905 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events - null null
+2025-07-05 23:24:56.985 +05:30 [INF] Handling GET request for /api/events
+2025-07-05 23:24:56.986 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:24:57.007 +05:30 [INF] Route matched with {action = "GetEvents", controller = "Event"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEvents() on controller InventoryManagement.Controllers.EventController (InventoryManagement).
+2025-07-05 23:25:00.257 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-07-05 23:25:00.266 +05:30 [INF] Executed action InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement) in 3256.4988ms
+2025-07-05 23:25:00.266 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:25:00.269 +05:30 [INF] Completed GET request for /api/events
+2025-07-05 23:25:00.270 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events - 200 null application/json; charset=utf-8 3365.0677ms
+2025-07-05 23:25:28.373 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events - null null
+2025-07-05 23:25:28.411 +05:30 [INF] Handling GET request for /api/events
+2025-07-05 23:25:28.411 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:25:28.411 +05:30 [INF] Route matched with {action = "GetEvents", controller = "Event"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEvents() on controller InventoryManagement.Controllers.EventController (InventoryManagement).
+2025-07-05 23:25:30.418 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-07-05 23:25:30.420 +05:30 [INF] Executed action InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement) in 2008.7145ms
+2025-07-05 23:25:30.420 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:25:30.423 +05:30 [INF] Completed GET request for /api/events
+2025-07-05 23:25:30.423 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events - 200 null application/json; charset=utf-8 2050.6088ms
+2025-07-05 23:25:30.451 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/favicon.ico - null null
+2025-07-05 23:25:30.457 +05:30 [INF] Handling GET request for /favicon.ico
+2025-07-05 23:25:30.460 +05:30 [INF] Completed GET request for /favicon.ico
+2025-07-05 23:25:30.461 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/favicon.ico - 404 null null 10.4528ms
+2025-07-05 23:25:30.462 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44372/favicon.ico, Response status code: 404
+2025-07-05 23:25:38.749 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events/Getevents - null null
+2025-07-05 23:25:38.756 +05:30 [INF] Handling GET request for /api/events/Getevents
+2025-07-05 23:25:38.759 +05:30 [INF] Completed GET request for /api/events/Getevents
+2025-07-05 23:25:38.760 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events/Getevents - 404 null null 11.7623ms
+2025-07-05 23:25:38.760 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44372/api/events/Getevents, Response status code: 404
+2025-07-05 23:25:49.684 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/events - null null
+2025-07-05 23:25:49.688 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:25:49.691 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/events - 204 null null 6.8112ms
+2025-07-05 23:25:49.692 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events - null null
+2025-07-05 23:25:49.692 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:25:49.770 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:55:49 PM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-07-05 23:25:49.826 +05:30 [ERR] Authentication failed: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:55:49 PM'.
+2025-07-05 23:25:49.827 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:55:49 PM'.
+2025-07-05 23:25:49.831 +05:30 [INF] Handling GET request for /api/events
+2025-07-05 23:25:49.831 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:25:49.831 +05:30 [INF] Route matched with {action = "GetEvents", controller = "Event"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEvents() on controller InventoryManagement.Controllers.EventController (InventoryManagement).
+2025-07-05 23:27:07.941 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-07-05 23:27:07.961 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/events - null null
+2025-07-05 23:27:07.962 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:27:07.965 +05:30 [INF] Executed action InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement) in 78134.0057ms
+2025-07-05 23:27:07.965 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/events - 204 null null 5.3703ms
+2025-07-05 23:27:07.965 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:27:07.970 +05:30 [INF] Completed GET request for /api/events
+2025-07-05 23:27:07.972 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/events - null null
+2025-07-05 23:27:07.972 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events - 499 null application/json; charset=utf-8 78279.7209ms
+2025-07-05 23:27:07.972 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:27:07.975 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/events - 204 null null 3.9259ms
+2025-07-05 23:27:07.975 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events - null null
+2025-07-05 23:27:07.976 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:27:07.985 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:57:07 PM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-07-05 23:27:07.986 +05:30 [ERR] Authentication failed: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:57:07 PM'.
+2025-07-05 23:27:07.986 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:57:07 PM'.
+2025-07-05 23:27:07.989 +05:30 [INF] Handling GET request for /api/events
+2025-07-05 23:27:07.989 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:27:07.989 +05:30 [INF] Route matched with {action = "GetEvents", controller = "Event"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEvents() on controller InventoryManagement.Controllers.EventController (InventoryManagement).
+2025-07-05 23:27:09.080 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-07-05 23:27:09.082 +05:30 [INF] Executed action InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement) in 1093.0418ms
+2025-07-05 23:27:09.082 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:27:09.085 +05:30 [INF] Completed GET request for /api/events
+2025-07-05 23:27:09.086 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events - 200 null application/json; charset=utf-8 1111.6112ms
+2025-07-05 23:27:26.278 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/events - null null
+2025-07-05 23:27:26.280 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:27:26.281 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/events - 204 null null 2.7855ms
+2025-07-05 23:27:26.290 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events - null null
+2025-07-05 23:27:26.290 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:27:26.293 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:57:26 PM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-07-05 23:27:26.294 +05:30 [ERR] Authentication failed: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:57:26 PM'.
+2025-07-05 23:27:26.294 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 5:57:26 PM'.
+2025-07-05 23:27:26.313 +05:30 [INF] Handling GET request for /api/events
+2025-07-05 23:27:26.314 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:27:26.314 +05:30 [INF] Route matched with {action = "GetEvents", controller = "Event"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEvents() on controller InventoryManagement.Controllers.EventController (InventoryManagement).
+2025-07-05 23:27:26.314 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-07-05 23:27:26.314 +05:30 [INF] Executed action InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement) in 0.6875ms
+2025-07-05 23:27:26.315 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:27:26.317 +05:30 [INF] Completed GET request for /api/events
+2025-07-05 23:27:26.318 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events - 200 null application/json; charset=utf-8 28.0028ms
+2025-07-05 23:31:27.414 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/events - null null
+2025-07-05 23:31:27.418 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:31:27.420 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/events - 204 null null 6.7863ms
+2025-07-05 23:31:27.421 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events - null null
+2025-07-05 23:31:27.426 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:31:27.439 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:01:27 PM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-07-05 23:31:27.440 +05:30 [ERR] Authentication failed: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:01:27 PM'.
+2025-07-05 23:31:27.440 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:01:27 PM'.
+2025-07-05 23:31:27.444 +05:30 [INF] Handling GET request for /api/events
+2025-07-05 23:31:27.444 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:31:27.444 +05:30 [INF] Route matched with {action = "GetEvents", controller = "Event"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEvents() on controller InventoryManagement.Controllers.EventController (InventoryManagement).
+2025-07-05 23:31:27.444 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-07-05 23:31:27.445 +05:30 [INF] Executed action InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement) in 0.9656ms
+2025-07-05 23:31:27.445 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:31:27.448 +05:30 [INF] Completed GET request for /api/events
+2025-07-05 23:31:27.448 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events - 200 null application/json; charset=utf-8 26.9498ms
+2025-07-05 23:31:36.123 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/events/1 - null null
+2025-07-05 23:31:36.123 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:31:36.123 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/events/1 - 204 null null 0.782ms
+2025-07-05 23:31:36.125 +05:30 [INF] Request starting HTTP/2 DELETE https://localhost:44372/api/events/1 - null null
+2025-07-05 23:31:36.125 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:31:36.126 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:01:36 PM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-07-05 23:31:36.126 +05:30 [ERR] Authentication failed: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:01:36 PM'.
+2025-07-05 23:31:36.126 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:01:36 PM'.
+2025-07-05 23:31:36.129 +05:30 [INF] Handling DELETE request for /api/events/1
+2025-07-05 23:31:36.132 +05:30 [INF] Completed DELETE request for /api/events/1
+2025-07-05 23:31:36.132 +05:30 [INF] Request finished HTTP/2 DELETE https://localhost:44372/api/events/1 - 404 null null 7.5395ms
+2025-07-05 23:31:36.132 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: DELETE https://localhost:44372/api/events/1, Response status code: 404
+2025-07-05 23:32:01.349 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/events - null null
+2025-07-05 23:32:01.350 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:32:01.350 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/events - 204 null null 1.1518ms
+2025-07-05 23:32:01.367 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events - null null
+2025-07-05 23:32:01.367 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:32:01.372 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:02:01 PM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-07-05 23:32:01.372 +05:30 [ERR] Authentication failed: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:02:01 PM'.
+2025-07-05 23:32:01.372 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:02:01 PM'.
+2025-07-05 23:32:01.375 +05:30 [INF] Handling GET request for /api/events
+2025-07-05 23:32:01.376 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:32:01.376 +05:30 [INF] Route matched with {action = "GetEvents", controller = "Event"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEvents() on controller InventoryManagement.Controllers.EventController (InventoryManagement).
+2025-07-05 23:32:01.376 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-07-05 23:32:01.377 +05:30 [INF] Executed action InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement) in 0.7186ms
+2025-07-05 23:32:01.377 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:32:01.379 +05:30 [INF] Completed GET request for /api/events
+2025-07-05 23:32:01.379 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events - 200 null application/json; charset=utf-8 12.7596ms
+2025-07-05 23:37:26.609 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/events - null null
+2025-07-05 23:37:26.609 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:37:26.613 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/events - 204 null null 4.7116ms
+2025-07-05 23:37:26.618 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events - null null
+2025-07-05 23:37:26.619 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:37:26.626 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:07:26 PM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-07-05 23:37:26.626 +05:30 [ERR] Authentication failed: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:07:26 PM'.
+2025-07-05 23:37:26.626 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:07:26 PM'.
+2025-07-05 23:37:26.629 +05:30 [INF] Handling GET request for /api/events
+2025-07-05 23:37:26.629 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:37:26.630 +05:30 [INF] Route matched with {action = "GetEvents", controller = "Event"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEvents() on controller InventoryManagement.Controllers.EventController (InventoryManagement).
+2025-07-05 23:37:26.630 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-07-05 23:37:26.631 +05:30 [INF] Executed action InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement) in 1.1572ms
+2025-07-05 23:37:26.631 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:37:26.633 +05:30 [INF] Completed GET request for /api/events
+2025-07-05 23:37:26.634 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events - 200 null application/json; charset=utf-8 16.4341ms
+2025-07-05 23:39:32.316 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/events - null null
+2025-07-05 23:39:32.317 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:39:32.319 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/events - 204 null null 8.7936ms
+2025-07-05 23:39:32.321 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events - null null
+2025-07-05 23:39:32.321 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:39:32.323 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:09:32 PM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-07-05 23:39:32.323 +05:30 [ERR] Authentication failed: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:09:32 PM'.
+2025-07-05 23:39:32.323 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:09:32 PM'.
+2025-07-05 23:39:32.326 +05:30 [INF] Handling GET request for /api/events
+2025-07-05 23:39:32.326 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:39:32.326 +05:30 [INF] Route matched with {action = "GetEvents", controller = "Event"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEvents() on controller InventoryManagement.Controllers.EventController (InventoryManagement).
+2025-07-05 23:39:32.326 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-07-05 23:39:32.327 +05:30 [INF] Executed action InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement) in 0.9083ms
+2025-07-05 23:39:32.327 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:39:32.330 +05:30 [INF] Completed GET request for /api/events
+2025-07-05 23:39:32.330 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events - 200 null application/json; charset=utf-8 9.0364ms
+2025-07-05 23:40:06.522 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/events - null null
+2025-07-05 23:40:06.523 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:40:06.523 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/events - 204 null null 1.365ms
+2025-07-05 23:40:06.526 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events - null null
+2025-07-05 23:40:06.526 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:40:06.527 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:10:06 PM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-07-05 23:40:06.528 +05:30 [ERR] Authentication failed: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:10:06 PM'.
+2025-07-05 23:40:06.528 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:10:06 PM'.
+2025-07-05 23:40:06.531 +05:30 [INF] Handling GET request for /api/events
+2025-07-05 23:40:06.531 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:40:06.531 +05:30 [INF] Route matched with {action = "GetEvents", controller = "Event"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEvents() on controller InventoryManagement.Controllers.EventController (InventoryManagement).
+2025-07-05 23:40:06.531 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-07-05 23:40:06.532 +05:30 [INF] Executed action InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement) in 0.652ms
+2025-07-05 23:40:06.532 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:40:06.534 +05:30 [INF] Completed GET request for /api/events
+2025-07-05 23:40:06.534 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events - 200 null application/json; charset=utf-8 8.1902ms
+2025-07-05 23:40:46.364 +05:30 [INF] User profile is available. Using 'C:\Users\SharadTripathi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-05 23:40:46.573 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/swagger/index.html - null null
+2025-07-05 23:40:46.628 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-05 23:40:46.633 +05:30 [INF] Hosting environment: Development
+2025-07-05 23:40:46.635 +05:30 [INF] Content root path: C:\Sharad\Download\InventoryManagement Backend\InventoryManagement
+2025-07-05 23:40:46.800 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-05 23:40:46.802 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/_vs/browserLink - null null
+2025-07-05 23:40:46.804 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/swagger/index.html - 200 null text/html;charset=utf-8 233.4155ms
+2025-07-05 23:40:46.808 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 7.8162ms
+2025-07-05 23:40:46.842 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/_vs/browserLink - 200 null text/javascript; charset=UTF-8 39.2455ms
+2025-07-05 23:40:46.873 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/swagger/v1/swagger.json - null null
+2025-07-05 23:40:46.883 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.8496ms
+2025-07-05 23:40:53.801 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/events - null null
+2025-07-05 23:40:53.820 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:40:53.824 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/events - 204 null null 25.2978ms
+2025-07-05 23:40:53.840 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events - null null
+2025-07-05 23:40:53.843 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:40:54.010 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:10:54 PM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-07-05 23:40:54.042 +05:30 [ERR] Authentication failed: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:10:54 PM'.
+2025-07-05 23:40:54.046 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:10:54 PM'.
+2025-07-05 23:40:54.055 +05:30 [INF] Handling GET request for /api/events
+2025-07-05 23:40:54.056 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:40:54.082 +05:30 [INF] Route matched with {action = "GetEvents", controller = "Event"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEvents() on controller InventoryManagement.Controllers.EventController (InventoryManagement).
+2025-07-05 23:40:56.941 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-07-05 23:40:56.951 +05:30 [INF] Executed action InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement) in 2866.0319ms
+2025-07-05 23:40:56.951 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:40:56.954 +05:30 [INF] Completed GET request for /api/events
+2025-07-05 23:40:56.955 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events - 200 null application/json; charset=utf-8 3114.6559ms
+2025-07-05 23:43:46.900 +05:30 [INF] User profile is available. Using 'C:\Users\SharadTripathi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-07-05 23:43:47.121 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/swagger/index.html - null null
+2025-07-05 23:43:47.168 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-05 23:43:47.173 +05:30 [INF] Hosting environment: Development
+2025-07-05 23:43:47.176 +05:30 [INF] Content root path: C:\Sharad\Download\InventoryManagement Backend\InventoryManagement
+2025-07-05 23:43:47.343 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/swagger/index.html - 200 null text/html;charset=utf-8 230.5768ms
+2025-07-05 23:43:47.344 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-05 23:43:47.345 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/_vs/browserLink - null null
+2025-07-05 23:43:47.352 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 6.9622ms
+2025-07-05 23:43:47.388 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/_vs/browserLink - 200 null text/javascript; charset=UTF-8 43.1944ms
+2025-07-05 23:43:47.421 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/swagger/v1/swagger.json - null null
+2025-07-05 23:43:47.433 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.6814ms
+2025-07-05 23:43:51.779 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:44372/api/events - null null
+2025-07-05 23:43:51.788 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:43:51.792 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:44372/api/events - 204 null null 13.067ms
+2025-07-05 23:43:51.797 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events - null null
+2025-07-05 23:43:51.798 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:43:52.029 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:13:52 PM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-07-05 23:43:52.065 +05:30 [ERR] Authentication failed: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:13:52 PM'.
+2025-07-05 23:43:52.070 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/5/2025 5:04:46 PM', Current time (UTC): '7/5/2025 6:13:52 PM'.
+2025-07-05 23:43:52.080 +05:30 [INF] Handling GET request for /api/events
+2025-07-05 23:43:52.081 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:43:52.105 +05:30 [INF] Route matched with {action = "GetEvents", controller = "Event"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEvents() on controller InventoryManagement.Controllers.EventController (InventoryManagement).
+2025-07-05 23:43:54.832 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-07-05 23:43:54.842 +05:30 [INF] Executed action InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement) in 2733.939ms
+2025-07-05 23:43:54.842 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:43:54.846 +05:30 [INF] Completed GET request for /api/events
+2025-07-05 23:43:54.846 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events - 200 null application/json; charset=utf-8 3049.052ms
+2025-07-05 23:46:51.461 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events - null null
+2025-07-05 23:46:51.466 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:46:51.478 +05:30 [INF] Handling GET request for /api/events
+2025-07-05 23:46:51.479 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:46:51.480 +05:30 [INF] Route matched with {action = "GetEvents", controller = "Event"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEvents() on controller InventoryManagement.Controllers.EventController (InventoryManagement).
+2025-07-05 23:46:53.399 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-07-05 23:46:53.400 +05:30 [INF] Executed action InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement) in 1919.6896ms
+2025-07-05 23:46:53.400 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:46:53.403 +05:30 [INF] Completed GET request for /api/events
+2025-07-05 23:46:53.404 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events - 200 null application/json; charset=utf-8 1943.8347ms
+2025-07-05 23:47:10.400 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44372/api/events - null null
+2025-07-05 23:47:10.400 +05:30 [INF] CORS policy execution successful.
+2025-07-05 23:47:10.406 +05:30 [INF] Handling GET request for /api/events
+2025-07-05 23:47:10.406 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:47:10.406 +05:30 [INF] Route matched with {action = "GetEvents", controller = "Event"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEvents() on controller InventoryManagement.Controllers.EventController (InventoryManagement).
+2025-07-05 23:47:13.118 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-07-05 23:47:13.121 +05:30 [INF] Executed action InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement) in 2714.8201ms
+2025-07-05 23:47:13.121 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.EventController.GetEvents (InventoryManagement)'
+2025-07-05 23:47:13.124 +05:30 [INF] Completed GET request for /api/events
+2025-07-05 23:47:13.125 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44372/api/events - 200 null application/json; charset=utf-8 2725.0859ms

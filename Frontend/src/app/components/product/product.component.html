@@ -1,0 +1,92 @@
+<div class="product-page">
+
+  <!-- Heading -->
+  <h2>Products</h2>
+
+  <!-- Product Grid -->
+  <div class="product-list">
+    <div *ngFor="let product of products" class="product-item">
+      <div class="product-details">
+        <span>{{ product.name }}</span>
+        <span>${{ product.price }}</span>
+        <span>Stock: {{ product.stockQuantity }}</span>
+      </div>
+      <div class="product-actions">
+        <button class="edit-button" (click)="editProduct(product)">Edit</button>
+        <button class="delete-button" (click)="deleteProduct(product.id)">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Forms Section -->
+  <div class="forms-wrapper">
+
+    <!-- Add New Product -->
+    <div class="form-section">
+      <h3>Add New Product</h3>
+      <form #productForm="ngForm" (ngSubmit)="addProduct(productForm)">
+        <input
+          type="text"
+          [(ngModel)]="newProduct.name"
+          name="name"
+          placeholder="Product Name"
+          required
+          #name="ngModel"
+        />
+        <input
+          type="number"
+          [(ngModel)]="newProduct.price"
+          name="price"
+          placeholder="Price"
+          required
+          #price="ngModel"
+        />
+        <input
+          type="number"
+          [(ngModel)]="newProduct.stockQuantity"
+          name="stock"
+          placeholder="Stock"
+          required
+          #stock="ngModel"
+        />
+        <div *ngIf="productForm.submitted && productForm.invalid" class="error-message">
+          <p>Please fill in all required fields.</p>
+        </div>
+        <button type="submit">Add Product</button>
+      </form>
+    </div>
+
+    <!-- Edit Existing Product -->
+    <div class="form-section" *ngIf="isEditing">
+      <h3>Edit Product</h3>
+      <form (ngSubmit)="updateProduct()">
+        <input
+          type="text"
+          [(ngModel)]="editedProduct.name"
+          name="name"
+          placeholder="Product Name"
+          required
+        />
+        <input
+          type="number"
+          [(ngModel)]="editedProduct.price"
+          name="price"
+          placeholder="Price"
+          required
+        />
+        <input
+          type="number"
+          [(ngModel)]="editedProduct.stockQuantity"
+          name="stock"
+          placeholder="Stock"
+          required
+        />
+        <div class="product-actions">
+          <button type="submit">Update Product</button>
+          <button type="button" (click)="cancelEdit()">Cancel</button>
+        </div>
+      </form>
+    </div>
+
+  </div>
+</div>

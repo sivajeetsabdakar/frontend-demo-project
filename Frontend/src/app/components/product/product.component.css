@@ -1,0 +1,338 @@
+
+   :host {
+    display: block;
+    padding: 1.5rem 2rem;
+    background: #f4f7f8;
+    font-family: "Segoe UI", Arial, sans-serif;
+  }
+  
+
+  h2 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    color: #333;
+  }
+  
+
+  .product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;                 
+    margin-bottom: 2rem;       
+  }
+  
+  .product-item {
+    background: #fff;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  }
+  
+  /* Details text tighter */
+  .product-details span {
+    display: block;
+    line-height: 1.3;
+    color: #444;
+    margin-bottom: 0.25rem;
+  }
+  
+  .product-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+  
+  /* For Edit/Delete buttons */
+button.edit-button,
+button.delete-button {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Black / white high-contrast */
+button.edit-button {
+  background: #2c3e50;
+  color: #fff;
+}
+button.edit-button:hover {
+  background: #333;
+}
+
+button.delete-button {
+  background: #2c3e50;
+  color: #fff;
+}
+button.delete-button:hover {
+  background: #333;
+}
+
+  .forms-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;                 
+  }
+  
+  .form-section {
+    background: #fff;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    padding: 1.5rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  }
+  
+  /* Form heading */
+  .form-section h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+    color: #333;
+  }
+  
+  
+  .form-section input {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  
+  .form-section input:focus {
+    border-color: #000;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0,0,0,0.1);
+  }
+  
+ 
+  .form-section .product-actions,
+  .form-section form > button[type="submit"],
+  .form-section form > button[type="button"] {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+  
+  /* For form buttons (submit/cancel) */
+.form-section button[type="submit"],
+.form-section button[type="button"] {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer; 
+}
+
+/* Add / Update button */
+.form-section button[type="submit"] {
+  background: #2c3e50;
+  color: #fff;
+}
+.form-section button[type="submit"]:hover {
+  background: #333;
+}
+
+/* Cancel button */
+.form-section button[type="button"] {
+  background: #888;
+  color: #fff;
+}
+.form-section button[type="button"]:hover {
+  background: #555;
+}
+
+
+  .error-message {
+    color: #e74c3c;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .non-admin-message {
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    text-align: center;
+    color: #6c757d;
+  }
+
+/* Mobile Responsive Styles */
+@media (max-width: 768px) {
+  :host {
+    padding: 1rem 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .product-list {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .product-item {
+    padding: 0.875rem;
+  }
+
+  .product-details span {
+    font-size: 0.9rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .product-actions {
+    gap: 0.4rem;
+    margin-top: 0.4rem;
+  }
+
+  button.edit-button,
+  button.delete-button {
+    padding: 0.35rem 0.7rem;
+    font-size: 0.8rem;
+  }
+
+  .forms-wrapper {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .form-section {
+    padding: 1.25rem;
+  }
+
+  .form-section h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.875rem;
+  }
+
+  .form-section input {
+    padding: 0.5rem 0.625rem;
+    margin-bottom: 0.875rem;
+    font-size: 16px; /* Prevents zoom on iOS */
+  }
+
+  .form-section .product-actions,
+  .form-section form > button[type="submit"],
+  .form-section form > button[type="button"] {
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+  }
+
+  .form-section button[type="submit"],
+  .form-section button[type="button"] {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  :host {
+    padding: 0.75rem 1rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .product-list {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .product-item {
+    padding: 0.75rem;
+  }
+
+  .product-details span {
+    font-size: 0.85rem;
+  }
+
+  .product-actions {
+    gap: 0.3rem;
+    margin-top: 0.3rem;
+  }
+
+  button.edit-button,
+  button.delete-button {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.75rem;
+  }
+
+  .forms-wrapper {
+    gap: 1rem;
+  }
+
+  .form-section {
+    padding: 1rem;
+  }
+
+  .form-section h3 {
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .form-section input {
+    padding: 0.45rem 0.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .form-section .product-actions,
+  .form-section form > button[type="submit"],
+  .form-section form > button[type="button"] {
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+
+  .form-section button[type="submit"],
+  .form-section button[type="button"] {
+    padding: 0.625rem 0.875rem;
+    font-size: 0.9rem;
+  }
+
+  .error-message {
+    font-size: 0.85rem;
+  }
+
+  .non-admin-message {
+    margin-top: 1.5rem;
+    padding: 0.875rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* Tablet Styles */
+@media (min-width: 769px) and (max-width: 1024px) {
+  :host {
+    padding: 1.25rem 1.75rem;
+  }
+
+  .product-list {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.875rem;
+  }
+
+  .forms-wrapper {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.75rem;
+  }
+}

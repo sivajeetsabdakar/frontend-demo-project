@@ -1,0 +1,26 @@
+2025-03-11 19:38:40.223 +05:30 [INF] Now listening on: http://localhost:7031
+2025-03-11 19:38:40.277 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-03-11 19:38:40.279 +05:30 [INF] Hosting environment: Development
+2025-03-11 19:38:40.281 +05:30 [INF] Content root path: C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement
+2025-03-11 19:38:40.850 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-11 19:38:41.028 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 183.6283ms
+2025-03-11 19:38:41.032 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-11 19:38:41.033 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-11 19:38:41.035 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 2.7852ms
+2025-03-11 19:38:41.074 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 40.8804ms
+2025-03-11 19:38:41.177 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-11 19:38:41.182 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 5.0673ms
+2025-03-11 19:38:52.624 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/orders - application/json 50
+2025-03-11 19:38:52.630 +05:30 [INF] CORS policy execution failed.
+2025-03-11 19:38:52.632 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-11 19:38:52.639 +05:30 [INF] Handling POST request for /api/orders
+2025-03-11 19:38:52.640 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.PlaceOrder (InventoryManagement)'
+2025-03-11 19:38:52.657 +05:30 [INF] Route matched with {action = "PlaceOrder", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PlaceOrder(System.Collections.Generic.List`1[InventoryManagement.Models.OrderItem]) on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-11 19:39:00.603 +05:30 [INF] Starting to send email to anonymous.rast@yopmail.com.
+2025-03-11 19:39:20.065 +05:30 [INF] Sending email with subject: Order Confirmation.
+2025-03-11 19:39:32.410 +05:30 [INF] Email sent successfully to anonymous.rast@yopmail.com.
+2025-03-11 19:39:38.095 +05:30 [INF] Executing OkObjectResult, writing value of type 'InventoryManagement.Models.Order'.
+2025-03-11 19:39:42.261 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.PlaceOrder (InventoryManagement) in 49601.7981ms
+2025-03-11 19:39:42.261 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.PlaceOrder (InventoryManagement)'
+2025-03-11 19:39:42.265 +05:30 [INF] Completed POST request for /api/orders
+2025-03-11 19:39:42.266 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/orders - 200 null application/json; charset=utf-8 49642.6836ms

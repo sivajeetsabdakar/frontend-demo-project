@@ -1,0 +1,720 @@
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\appsettings.json
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\InventoryManagement.staticwebassets.endpoints.json
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\InventoryManagement.exe
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\InventoryManagement.deps.json
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\InventoryManagement.runtimeconfig.json
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\InventoryManagement.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\InventoryManagement.pdb
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\MailKit.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.Bcl.Memory.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\MimeKit.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Serilog.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Serilog.Extensions.Logging.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Serilog.Sinks.File.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.csproj.AssemblyReference.cache
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.AssemblyInfoInputs.cache
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.AssemblyInfo.cs
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.csproj.CoreCompileInputs.cache
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\scopedcss\bundle\InventoryManagement.styles.css
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets\msbuild.InventoryManagement.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets\msbuild.InventoryManagement.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets\msbuild.build.InventoryManagement.props
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.InventoryManagement.props
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.InventoryManagement.props
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\Inventor.F96114ED.Up2Date
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\refint\InventoryManagement.dll
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.pdb
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.genruntimeconfig.cache
+C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement\obj\Debug\net8.0\ref\InventoryManagement.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\appsettings.json
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\InventoryManagement.staticwebassets.endpoints.json
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\InventoryManagement.exe
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\InventoryManagement.deps.json
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\InventoryManagement.runtimeconfig.json
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\InventoryManagement.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\InventoryManagement.pdb
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\MailKit.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.Bcl.Memory.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\MimeKit.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Serilog.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Serilog.Extensions.Logging.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Serilog.Sinks.File.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.csproj.AssemblyReference.cache
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.AssemblyInfoInputs.cache
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.AssemblyInfo.cs
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.csproj.CoreCompileInputs.cache
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\scopedcss\bundle\InventoryManagement.styles.css
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets\msbuild.InventoryManagement.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets\msbuild.InventoryManagement.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets\msbuild.build.InventoryManagement.props
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.InventoryManagement.props
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.InventoryManagement.props
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\Inventor.F96114ED.Up2Date
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\refint\InventoryManagement.dll
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.pdb
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\InventoryManagement.genruntimeconfig.cache
+C:\Users\tgatp\Downloads\Sampark\InventoryManagement\InventoryManagement\InventoryManagement\obj\Debug\net8.0\ref\InventoryManagement.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\appsettings.json
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.staticwebassets.endpoints.json
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.exe
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.deps.json
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.runtimeconfig.json
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.pdb
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\MailKit.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Bcl.Memory.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\MimeKit.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Serilog.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Serilog.Extensions.Logging.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Serilog.Sinks.File.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.csproj.AssemblyReference.cache
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.AssemblyInfoInputs.cache
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.AssemblyInfo.cs
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.csproj.CoreCompileInputs.cache
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\scopedcss\bundle\InventoryManagement.styles.css
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets\msbuild.InventoryManagement.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets\msbuild.InventoryManagement.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets\msbuild.build.InventoryManagement.props
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.InventoryManagement.props
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.InventoryManagement.props
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\Inventor.F96114ED.Up2Date
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\refint\InventoryManagement.dll
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.pdb
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.genruntimeconfig.cache
+C:\Users\shubham.rastogi\Documents\Saish Docs\Prinshu\InventoryManagement - 2\InventoryManagement - 2\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\ref\InventoryManagement.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\appsettings.Development.json
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\appsettings.json
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.staticwebassets.endpoints.json
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.exe
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.deps.json
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.runtimeconfig.json
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.pdb
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\MailKit.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Bcl.Memory.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\MimeKit.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Serilog.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Serilog.Extensions.Logging.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Serilog.Sinks.File.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.csproj.AssemblyReference.cache
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.AssemblyInfoInputs.cache
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.AssemblyInfo.cs
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.csproj.CoreCompileInputs.cache
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.MvcApplicationPartsAssemblyInfo.cs
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.MvcApplicationPartsAssemblyInfo.cache
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\scopedcss\bundle\InventoryManagement.styles.css
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.build.json
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.development.json
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\Inventor.F96114ED.Up2Date
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\refint\InventoryManagement.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.pdb
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.genruntimeconfig.cache
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\obj\Debug\net8.0\ref\InventoryManagement.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Azure.Core.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Azure.Identity.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Humanizer.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.ClientModel.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.CodeDom.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Text.Json.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Sharad\Download\InventoryManagement Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\appsettings.Development.json
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\appsettings.json
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.staticwebassets.endpoints.json
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.exe
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.deps.json
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.runtimeconfig.json
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.pdb
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Azure.Core.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Azure.Identity.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Humanizer.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\MailKit.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Bcl.Memory.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\MimeKit.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Serilog.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Serilog.Extensions.Logging.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Serilog.Sinks.File.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.ClientModel.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.CodeDom.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Memory.Data.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Text.Json.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.csproj.AssemblyReference.cache
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.AssemblyInfoInputs.cache
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.AssemblyInfo.cs
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.csproj.CoreCompileInputs.cache
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.MvcApplicationPartsAssemblyInfo.cs
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.MvcApplicationPartsAssemblyInfo.cache
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.sourcelink.json
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\scopedcss\bundle\InventoryManagement.styles.css
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.build.json
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.development.json
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\Inventor.F96114ED.Up2Date
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\refint\InventoryManagement.dll
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.pdb
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.genruntimeconfig.cache
+C:\eeee\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\ref\InventoryManagement.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\appsettings.Development.json
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\appsettings.json
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.staticwebassets.endpoints.json
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.exe
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.deps.json
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.runtimeconfig.json
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\InventoryManagement.pdb
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Azure.Core.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Azure.Identity.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Humanizer.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\MailKit.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Bcl.Memory.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\MimeKit.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Serilog.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Serilog.Extensions.Logging.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Serilog.Sinks.File.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.ClientModel.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.CodeDom.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Text.Json.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.csproj.AssemblyReference.cache
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.GeneratedMSBuildEditorConfig.editorconfig
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.AssemblyInfoInputs.cache
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.AssemblyInfo.cs
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.csproj.CoreCompileInputs.cache
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.MvcApplicationPartsAssemblyInfo.cs
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.MvcApplicationPartsAssemblyInfo.cache
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\scopedcss\bundle\InventoryManagement.styles.css
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.build.json
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.development.json
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\Inventor.F96114ED.Up2Date
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\refint\InventoryManagement.dll
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.pdb
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\InventoryManagement.genruntimeconfig.cache
+D:\Codes\demoCA\InventoryMgmt\Backend\InventoryManagement\obj\Debug\net8.0\ref\InventoryManagement.dll

@@ -1,0 +1,166 @@
+.dashboard-layout {
+  width: 100%;
+  background: #fff;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  padding: 24px 0 0 0;
+}
+.dashboard-kpi-row {
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+.dashboard-charts-row {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+.dashboard-chart {
+  flex: 1;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,156,255,0.10);
+  padding: 18px 18px 12px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.dashboard-chart-title {
+  color: #009CFF;
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+.dashboard-chart-container {
+  width: 100%;
+  height: 260px;
+}
+.dashboard-bottom-row {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+.dashboard-bottom-chart {
+  flex: 1;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,156,255,0.10);
+  padding: 18px 18px 12px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.dashboard-bottom-table {
+  flex: 1;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,156,255,0.10);
+  padding: 18px 18px 12px 18px;
+  overflow-x: auto;
+}
+.dashboard-bottom-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+.dashboard-bottom-table th {
+  color: #009CFF;
+  font-weight: bold;
+  text-align: left;
+  padding: 6px 8px;
+  border-bottom: 2px solid #e0e0e0;
+}
+.dashboard-bottom-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #f0f0f0;
+}
+.dashboard-bottom-table tfoot td {
+  font-weight: bold;
+  color: #009CFF;
+  border-top: 2px solid #e0e0e0;
+}
+
+/* Filter indicator */
+.dashboard-chart.filtered {
+  border: 2px solid #ff6b35;
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.2);
+}
+
+.dashboard-chart.filtered .dashboard-chart-title::after {
+  content: " (Filtered)";
+  color: #ff6b35;
+  font-size: 0.9rem;
+  font-weight: normal;
+}
+
+/* Active filter indicator */
+.filter-indicator {
+  background: #ff6b35;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  margin-left: 8px;
+  display: inline-block;
+}
+
+/* Filter status bar */
+.filter-status {
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(255, 107, 53, 0.3);
+}
+
+.filter-status-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+.filter-status-content mat-icon {
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+}
+
+.clear-filter-btn {
+  margin-left: auto;
+  color: white;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.clear-filter-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.clear-filter-btn:active {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Filtered KPI cards */
+.dashboard-card.filtered {
+  border: 2px solid #ff6b35;
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.2);
+}
+
+/* Chart placeholder for SSR */
+.chart-placeholder {
+  width: 100%;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f5;
+  border-radius: 8px;
+  color: #666;
+  font-size: 1rem;
+} 

@@ -1,0 +1,20 @@
+<div class="notification-container">
+  <div *ngFor="let notif of notifications; trackBy: trackById"
+       class="notification" [ngClass]="notif.type"
+       [attr.data-notification-id]="notif.id"
+       (mouseenter)="onHover(notif.id)"
+       (mouseleave)="onLeave(notif.id)"
+       [style.opacity]="hoveredId === notif.id ? 1 : 0.8">
+    <span class="icon">
+      <ng-container [ngSwitch]="notif.type">
+        <img *ngSwitchCase="'success'" src="assets/icons/moneymoneymoneypodcastGlenJamesSpendingPlanwebsiteicon(1).svg" alt="Success" />
+        <img *ngSwitchCase="'error'" src="assets/icons/error.svg" alt="Error" />
+        <img *ngSwitchCase="'warning'" src="assets/icons/warning-svgrepo-com.svg" alt="Warning" />
+        <img *ngSwitchCase="'attention'" src="assets/icons/notification-bell.svg" alt="Attention" />
+      </ng-container>
+    </span>
+    <span class="message">
+      {{ hoveredId === notif.id ? notif.message : truncateToFirstSentence(notif.message) }}
+    </span>
+  </div>
+</div> 

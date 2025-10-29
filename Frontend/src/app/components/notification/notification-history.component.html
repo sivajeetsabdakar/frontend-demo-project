@@ -1,0 +1,41 @@
+<div class="notification-history-container" clickOutside (clickOutside)="closeDropdown()">
+  <button 
+    class="bell-button" 
+    (click)="toggleDropdown()" 
+    [class.has-notifications]="hasNotifications"
+    [attr.aria-label]="'View notification history for ' + currentEventLabel"
+    type="button">
+    <mat-icon>notifications</mat-icon>
+    <span class="notification-badge" *ngIf="hasNotifications">{{ notificationHistory.length }}</span>
+  </button>
+
+  <div class="notification-dropdown" *ngIf="isDropdownOpen" (click)="$event.stopPropagation()">
+    <div class="dropdown-header">
+      <h4>AI Notifications - {{ currentEventLabel }}</h4>
+      <button class="close-btn" (click)="closeDropdown()" type="button">
+        <mat-icon>close</mat-icon>
+      </button>
+    </div>
+    
+    <div class="notification-list" *ngIf="hasNotifications; else noNotifications">
+      <div 
+        *ngFor="let notification of notificationHistory; let i = index"
+        class="history-notification"
+        [ngClass]="getSeverityClass(notification.severity)">
+        <div class="notification-icon">
+          <mat-icon>{{ getSeverityIcon(notification.severity) }}</mat-icon>
+        </div>
+        <div class="notification-content">
+          <div class="notification-message" [innerHTML]="formatMessage(notification.message)"></div>
+        </div>
+      </div>
+    </div>
+
+    <ng-template #noNotifications>
+      <div class="no-notifications">
+        <mat-icon>notifications_off</mat-icon>
+        <p>No AI notifications available for {{ currentEventLabel }}</p>
+      </div>
+    </ng-template>
+  </div>
+</div> 

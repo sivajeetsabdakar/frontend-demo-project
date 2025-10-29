@@ -1,0 +1,51 @@
+.dashboard-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,156,255,0.10);
+  padding: 24px 20px 0px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 180px;
+  min-height: 110px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  position: relative;
+}
+.dashboard-card-title {
+  color: #009CFF;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.dashboard-card-value {
+  color: #222;
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+.dashboard-card-subtitle {
+  color: #888;
+  font-size: 0.95rem;
+  margin-top: 2px;
+}
+
+.filter-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #ff6b35;
+  color: white;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.filter-badge mat-icon {
+  font-size: 14px;
+  width: 14px;
+  height: 14px;
+} 

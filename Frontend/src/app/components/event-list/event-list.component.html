@@ -1,0 +1,29 @@
+<ng-container *ngIf="isBrowser">
+  <div class="ag-grid-wrapper mat-elevation-z2">
+    <ag-grid-angular
+      style="width: 100%;"
+      class="ag-theme-alpine custom-ag-grid"
+      [rowData]="rowData"
+      [columnDefs]="columnDefs"
+      (gridReady)="onGridReady($event)"
+      [domLayout]="'autoHeight'"
+      [pagination]="true"
+      [paginationPageSize]="15"
+      [paginationPageSizeSelector]="[15, 20, 50, 100]"
+      [overlayLoadingTemplate]="customLoadingTemplate">
+    </ag-grid-angular>
+
+    <div *ngIf="rowData && rowData.length === 0" class="empty-grid-message">
+      <mat-icon>event_busy</mat-icon>
+      <div>No events found.</div>
+      <div style="font-size:0.95em;color:#aaa;">Try adding a new event or adjusting your filters.</div>
+    </div>
+
+    <div class="visualise-btn-container">
+      <button mat-raised-button color="primary" (click)="onVisualise()">
+        <mat-icon>insights</mat-icon>
+        Visualise
+      </button>
+    </div>
+  </div>
+</ng-container>

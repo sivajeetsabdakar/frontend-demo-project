@@ -1,0 +1,89 @@
+<div class="dashboard-layout">
+  <!-- Top Row: KPI Cards -->
+  <div class="dashboard-kpi-row">
+    <app-dashboard-card
+      *ngFor="let kpi of kpis"
+      [title]="kpi.title"
+      [value]="kpi.value"
+      [subtitle]="kpi.subtitle"
+      [class.filtered]="activeFilter !== null"
+    ></app-dashboard-card>
+  </div>
+  <!-- Filter Status -->
+  <div class="filter-status" *ngIf="activeFilter">
+    <div class="filter-status-content">
+      <mat-icon>filter_alt</mat-icon>
+      <span>Filtered by: {{ activeFilter.category }} ({{ activeFilter.chartId }})</span>
+      <button mat-icon-button (click)="clearFilter(); $event.stopPropagation()" class="clear-filter-btn" type="button" title="Clear filter">
+        <mat-icon>close</mat-icon>
+      </button>
+    </div>
+  </div>
+
+  <!-- Middle Row: Charts -->
+  <div class="dashboard-charts-row">
+    <div
+      class="dashboard-chart"
+      *ngFor="let chart of charts; let i = index"
+      [ngClass]="'chart-' + i"
+      [class.filtered]="activeFilter && activeFilter.chartId === 'chart-' + i"
+    >
+      <div class="dashboard-chart-title">
+        {{ chart.title }}
+        <span class="filter-indicator" *ngIf="activeFilter && activeFilter.chartId === 'chart-' + i">
+          Filtered: {{ activeFilter.category }}
+        </span>
+      </div>
+      <highcharts-chart
+        *ngIf="highchartsOptions[i] && isBrowser"
+        [Highcharts]="Highcharts"
+        [options]="highchartsOptions[i]"
+        style="width: 100%; height: 300px; display: block;"
+      ></highcharts-chart>
+      <div *ngIf="!isBrowser" class="chart-placeholder">
+        <p>Chart loading...</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Row: Bar Chart + Table -->
+  <div class="dashboard-bottom-row" *ngIf="table">
+    <div class="dashboard-bottom-chart" [class.filtered]="activeFilter && activeFilter.chartId === 'category-chart'">
+      <div class="dashboard-chart-title">
+        Footfall by Genre
+        <span class="filter-indicator" *ngIf="activeFilter && activeFilter.chartId === 'category-chart'">
+          Filtered: {{ activeFilter.category }}
+        </span>
+      </div>
+      <highcharts-chart
+        *ngIf="categoryBarOptions && isBrowser"
+        [Highcharts]="Highcharts"
+        [options]="categoryBarOptions"
+        style="width: 100%; height: 300px; display: block;"
+      ></highcharts-chart>
+      <div *ngIf="!isBrowser" class="chart-placeholder">
+        <p>Chart loading...</p>
+      </div>
+    </div>
+    <div class="dashboard-bottom-table">
+      <table>
+        <thead>
+          <tr>
+            <th *ngFor="let col of table?.columns">{{ col }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let row of table?.rows">
+            <td *ngFor="let col of table?.columns">{{ row[col] }}</td>
+          </tr>
+        </tbody>
+        <tfoot *ngIf="table.totalLabel">
+          <tr>
+            <td>{{ table.totalLabel }}</td>
+            <td>{{ table.totalValue }}</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+</div>

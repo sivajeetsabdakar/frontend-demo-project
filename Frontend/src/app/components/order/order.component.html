@@ -1,0 +1,88 @@
+<div>
+  <h2>Place Order</h2>
+
+  <div *ngFor="let item of orderItems; let i = index">
+    <!-- Dropdown for ProductId -->
+    <select [(ngModel)]="item.productId" required>
+      <option value="" disabled>Select Product</option>
+      <option *ngFor="let product of products" [value]="product.id" [disabled]="getStock(product) <= 0">
+        {{ product.name }} - ${{ product.price }} (Stock: {{ getStock(product) }})
+      </option>
+    </select>
+
+    <input
+      [(ngModel)]="item.quantity"
+      placeholder="Quantity"
+      type="number"
+      required
+    />
+
+    <button *ngIf="i > 0" class="removeProduct" (click)="removeItem(i)">
+      Remove
+    </button>
+  </div>
+
+  <div>
+    <button (click)="placeOrder()" [disabled]="loading">Place Order</button>
+  </div>
+
+  <!-- Loading message or spinner -->
+  <div *ngIf="loading" class="loading-message">
+    <p>Placing your order...</p>
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Success message display -->
+  <div *ngIf="successMessage" class="success-message">
+    {{ successMessage }}
+    <div class="email-info">
+      <a href="https://yopmail.com/en/wm" target="_blank">Check your order notification here.</a>
+      <p>Email: <strong>anonymous.rast&#64;gmail.com</strong></p>
+      <p>Use this email to check your order notification.</p>
+    </div>
+  </div>
+
+  <!-- Error message display -->
+  <div *ngIf="errorMessage" class="error-message">
+    {{ errorMessage }}
+  </div>
+
+  <!-- Order Table Display (showing Order ID, Product ID, Quantity, and status after placing the order) -->
+  <div *ngIf="orders">
+    <h3>Order Details</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Order ID</th>
+          <th>Product ID</th>
+          <th>Quantity</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let order of orders">
+          <ng-container *ngFor="let item of order.items">
+            <td>{{ order.id }}</td>
+            <td>{{ item.productId }}</td>
+            <td>{{ item.quantity }}</td>
+            <td>{{ order.status }}</td>
+          </ng-container>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div>
+  <h2>Cancel Order</h2>
+  <div>
+    <input #orderIdInput type="number" placeholder="Order ID" />
+    <button class="cancelOrder" (click)="cancelOrder(+orderIdInput.value)">
+      Cancel Order
+    </button>
+  </div>
+
+  <div *ngIf="cancellationMessage" class="cancellation-message">
+    {{ cancellationMessage }}
+  </div>
+</div>

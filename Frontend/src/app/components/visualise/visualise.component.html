@@ -1,0 +1,54 @@
+<div class="visualise-flex-wrapper">
+  <nav class="visualise-sidemenu" [class.closed]="!isMenuOpen">
+    <button class="hamburger-btn" (click)="toggleMenu()" aria-label="Toggle menu">
+      <span class="hamburger-icon"></span>
+    </button>
+    <mat-nav-list *ngIf="isMenuOpen">
+      <mat-list-item *ngFor="let view of eventViews" (click)="onViewChange(view.value)" [class.selected]="selectedView === view.value">
+        {{ view.label }}
+      </mat-list-item>
+    </mat-nav-list>
+  </nav>
+  <div class="visualise-content">
+    <div class="dashboard-heading" *ngIf="selectedView">
+      <h5>{{ selectedEventLabel }} Footfall</h5>
+      <div class="dashboard-controls">
+        <button mat-raised-button color="accent" (click)="clearFilters()" class="control-btn">
+          <mat-icon>clear_all</mat-icon>
+          Clear Filters
+        </button>
+        <button mat-raised-button color="primary" (click)="exportDashboard()" class="control-btn">
+          <mat-icon>download</mat-icon>
+          Export
+        </button>
+        <button mat-raised-button color="warn" (click)="refreshNotifications()" class="control-btn">
+          <mat-icon>refresh</mat-icon>
+          Refresh AI
+        </button>
+        <app-notification-history 
+          [currentEventType]="selectedView" 
+          [currentEventLabel]="selectedEventLabel">
+        </app-notification-history>
+      </div>
+    </div>
+    <ng-container *ngIf="dashboardKpis.length > 0; else defaultChart">
+      <app-dashboard-layout
+        [kpis]="dashboardKpis"
+        [charts]="dashboardCharts"
+        [table]="(selectedEventLabel === 'Event' || selectedEventLabel === 'Workshop') ? dashboardTable : null"
+        [activeFilter]="currentFilter"
+        [onChartClickHandler]="onChartClick.bind(this)"
+        (clearFilterClick)="clearFilters()">
+      </app-dashboard-layout>
+    </ng-container>
+    <ng-template #defaultChart>
+      <h3>Dashboard</h3>
+      <highcharts-chart
+        *ngIf="highchartsOptions"
+        [Highcharts]="Highcharts"
+        [options]="highchartsOptions"
+        style="width: 100%; height: 400px; display: block;"
+      ></highcharts-chart>
+    </ng-template>
+  </div>
+</div> 

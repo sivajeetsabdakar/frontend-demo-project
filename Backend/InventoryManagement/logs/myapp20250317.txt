@@ -1,0 +1,313 @@
+2025-03-17 12:00:44.237 +05:30 [INF] Now listening on: http://localhost:7031
+2025-03-17 12:00:44.347 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-03-17 12:00:44.350 +05:30 [INF] Hosting environment: Development
+2025-03-17 12:00:44.353 +05:30 [INF] Content root path: C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement
+2025-03-17 12:00:44.674 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-17 12:00:44.869 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 209.5438ms
+2025-03-17 12:00:44.879 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-17 12:00:44.879 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-17 12:00:44.882 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 4.3936ms
+2025-03-17 12:00:44.920 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.6906ms
+2025-03-17 12:00:44.961 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-17 12:00:44.970 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.2931ms
+2025-03-17 12:01:04.819 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/products - null null
+2025-03-17 12:01:04.819 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/products - null null
+2025-03-17 12:01:04.836 +05:30 [INF] Handling GET request for /api/products
+2025-03-17 12:01:04.836 +05:30 [INF] Handling GET request for /api/products
+2025-03-17 12:01:04.837 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-17 12:01:04.838 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-17 12:01:04.888 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-17 12:01:04.888 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-17 12:01:04.895 +05:30 [INF] Received request to get all products.
+2025-03-17 12:01:04.896 +05:30 [INF] Received request to get all products.
+2025-03-17 12:01:04.899 +05:30 [INF] Fetching all products.
+2025-03-17 12:01:04.901 +05:30 [INF] Fetching all products.
+2025-03-17 12:01:04.903 +05:30 [INF] Fetching all products.
+2025-03-17 12:01:04.905 +05:30 [INF] Fetching all products.
+2025-03-17 12:01:04.909 +05:30 [INF] Fetched 3 products.
+2025-03-17 12:01:04.910 +05:30 [INF] Fetched 3 products.
+2025-03-17 12:01:04.912 +05:30 [INF] Successfully retrieved 3 products.
+2025-03-17 12:01:04.913 +05:30 [INF] Successfully retrieved 3 products.
+2025-03-17 12:01:04.920 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-17 12:01:04.920 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-17 12:01:04.930 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 38.2649ms
+2025-03-17 12:01:04.930 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 38.2597ms
+2025-03-17 12:01:04.931 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-17 12:01:04.931 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-17 12:01:04.934 +05:30 [INF] Completed GET request for /api/products
+2025-03-17 12:01:04.934 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/products - 200 null application/json; charset=utf-8 114.8005ms
+2025-03-17 12:01:04.935 +05:30 [INF] Completed GET request for /api/products
+2025-03-17 12:01:04.935 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/products - 200 null application/json; charset=utf-8 115.849ms
+2025-03-17 12:01:05.110 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/products - null null
+2025-03-17 12:01:05.115 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:01:05.119 +05:30 [INF] Handling GET request for /api/products
+2025-03-17 12:01:05.119 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-17 12:01:05.120 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-17 12:01:05.123 +05:30 [INF] Received request to get all products.
+2025-03-17 12:01:05.126 +05:30 [INF] Fetching all products.
+2025-03-17 12:01:05.129 +05:30 [INF] Fetching all products.
+2025-03-17 12:01:05.132 +05:30 [INF] Fetched 3 products.
+2025-03-17 12:01:05.136 +05:30 [INF] Successfully retrieved 3 products.
+2025-03-17 12:01:05.136 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-17 12:01:05.139 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 19.4742ms
+2025-03-17 12:01:05.139 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-17 12:01:05.141 +05:30 [INF] Completed GET request for /api/products
+2025-03-17 12:01:05.142 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/products - 200 null application/json; charset=utf-8 31.3812ms
+2025-03-17 12:01:09.764 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:7031/api/products/update/1 - null null
+2025-03-17 12:01:09.766 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:01:09.768 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:7031/api/products/update/1 - 204 null null 4.2786ms
+2025-03-17 12:01:09.771 +05:30 [INF] Request starting HTTP/1.1 PUT http://localhost:7031/api/products/update/1 - application/json 57
+2025-03-17 12:01:09.772 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:01:09.778 +05:30 [INF] Handling PUT request for /api/products/update/1
+2025-03-17 12:01:09.779 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.UpdateProduct (InventoryManagement)'
+2025-03-17 12:01:09.798 +05:30 [INF] Route matched with {action = "UpdateProduct", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateProduct(Int32, InventoryManagement.Models.Product) on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-17 12:01:09.844 +05:30 [INF] Received request to update product with ID 1.
+2025-03-17 12:01:09.848 +05:30 [INF] Updating product with ID 1.
+2025-03-17 12:01:09.853 +05:30 [INF] Updating product with ID 1.
+2025-03-17 12:01:09.862 +05:30 [INF] Product with ID 1 updated successfully.
+2025-03-17 12:01:09.866 +05:30 [INF] Product with ID 1 updated successfully.
+2025-03-17 12:01:09.866 +05:30 [INF] Executing OkObjectResult, writing value of type 'InventoryManagement.Models.Product'.
+2025-03-17 12:01:09.867 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.UpdateProduct (InventoryManagement) in 68.3856ms
+2025-03-17 12:01:09.867 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.UpdateProduct (InventoryManagement)'
+2025-03-17 12:01:09.872 +05:30 [INF] Completed PUT request for /api/products/update/1
+2025-03-17 12:01:09.872 +05:30 [INF] Request finished HTTP/1.1 PUT http://localhost:7031/api/products/update/1 - 200 null application/json; charset=utf-8 101.2313ms
+2025-03-17 12:01:17.684 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:7031/api/products/update/1 - null null
+2025-03-17 12:01:17.685 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:01:17.686 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:7031/api/products/update/1 - 204 null null 1.8435ms
+2025-03-17 12:01:17.688 +05:30 [INF] Request starting HTTP/1.1 PUT http://localhost:7031/api/products/update/1 - application/json 57
+2025-03-17 12:01:17.689 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:01:17.695 +05:30 [INF] Handling PUT request for /api/products/update/1
+2025-03-17 12:01:17.695 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.UpdateProduct (InventoryManagement)'
+2025-03-17 12:01:17.695 +05:30 [INF] Route matched with {action = "UpdateProduct", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateProduct(Int32, InventoryManagement.Models.Product) on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-17 12:01:17.703 +05:30 [INF] Received request to update product with ID 1.
+2025-03-17 12:01:17.708 +05:30 [INF] Updating product with ID 1.
+2025-03-17 12:01:17.712 +05:30 [INF] Updating product with ID 1.
+2025-03-17 12:01:17.716 +05:30 [INF] Product with ID 1 updated successfully.
+2025-03-17 12:01:17.720 +05:30 [INF] Product with ID 1 updated successfully.
+2025-03-17 12:01:17.720 +05:30 [INF] Executing OkObjectResult, writing value of type 'InventoryManagement.Models.Product'.
+2025-03-17 12:01:17.720 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.UpdateProduct (InventoryManagement) in 25.0011ms
+2025-03-17 12:01:17.720 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.UpdateProduct (InventoryManagement)'
+2025-03-17 12:01:17.723 +05:30 [INF] Completed PUT request for /api/products/update/1
+2025-03-17 12:01:17.724 +05:30 [INF] Request finished HTTP/1.1 PUT http://localhost:7031/api/products/update/1 - 200 null application/json; charset=utf-8 35.6271ms
+2025-03-17 12:01:25.988 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:7031/api/products/update/2 - null null
+2025-03-17 12:01:25.989 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:01:25.989 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:7031/api/products/update/2 - 204 null null 0.7138ms
+2025-03-17 12:01:25.991 +05:30 [INF] Request starting HTTP/1.1 PUT http://localhost:7031/api/products/update/2 - application/json 57
+2025-03-17 12:01:25.991 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:01:25.997 +05:30 [INF] Handling PUT request for /api/products/update/2
+2025-03-17 12:01:25.998 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.UpdateProduct (InventoryManagement)'
+2025-03-17 12:01:25.998 +05:30 [INF] Route matched with {action = "UpdateProduct", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateProduct(Int32, InventoryManagement.Models.Product) on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-17 12:01:26.005 +05:30 [INF] Received request to update product with ID 2.
+2025-03-17 12:01:26.009 +05:30 [INF] Updating product with ID 2.
+2025-03-17 12:01:26.013 +05:30 [INF] Updating product with ID 2.
+2025-03-17 12:01:26.017 +05:30 [INF] Product with ID 2 updated successfully.
+2025-03-17 12:01:26.021 +05:30 [INF] Product with ID 2 updated successfully.
+2025-03-17 12:01:26.021 +05:30 [INF] Executing OkObjectResult, writing value of type 'InventoryManagement.Models.Product'.
+2025-03-17 12:01:26.022 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.UpdateProduct (InventoryManagement) in 23.8953ms
+2025-03-17 12:01:26.022 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.UpdateProduct (InventoryManagement)'
+2025-03-17 12:01:26.025 +05:30 [INF] Completed PUT request for /api/products/update/2
+2025-03-17 12:01:26.025 +05:30 [INF] Request finished HTTP/1.1 PUT http://localhost:7031/api/products/update/2 - 200 null application/json; charset=utf-8 34.8079ms
+2025-03-17 12:01:29.894 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/products - null null
+2025-03-17 12:01:29.894 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:01:29.901 +05:30 [INF] Handling GET request for /api/products
+2025-03-17 12:01:29.901 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-17 12:01:29.902 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-17 12:01:29.903 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/orders - null null
+2025-03-17 12:01:29.904 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:01:29.908 +05:30 [INF] Received request to get all products.
+2025-03-17 12:01:29.914 +05:30 [INF] Handling GET request for /api/orders
+2025-03-17 12:01:29.914 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-17 12:01:29.918 +05:30 [INF] Fetching all products.
+2025-03-17 12:01:29.920 +05:30 [INF] Fetching all products.
+2025-03-17 12:01:29.922 +05:30 [INF] Fetched 3 products.
+2025-03-17 12:01:29.924 +05:30 [INF] Successfully retrieved 3 products.
+2025-03-17 12:01:29.925 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-17 12:01:29.925 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 22.3176ms
+2025-03-17 12:01:29.925 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-17 12:01:29.927 +05:30 [INF] Completed GET request for /api/products
+2025-03-17 12:01:29.927 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/products - 200 null application/json; charset=utf-8 33.3531ms
+2025-03-17 12:01:29.928 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-17 12:01:29.939 +05:30 [INF] Received request to get all orders.
+2025-03-17 12:01:29.944 +05:30 [INF] Fetching all orders.
+2025-03-17 12:01:29.948 +05:30 [INF] Fetching all orders.
+2025-03-17 12:01:29.953 +05:30 [INF] Fetched 3 orders.
+2025-03-17 12:01:29.956 +05:30 [INF] Successfully retrieved 3 orders.
+2025-03-17 12:01:29.956 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-17 12:01:29.975 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 46.4687ms
+2025-03-17 12:01:29.975 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-17 12:01:29.978 +05:30 [INF] Completed GET request for /api/orders
+2025-03-17 12:01:29.978 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/orders - 200 null application/json; charset=utf-8 75.6265ms
+2025-03-17 12:01:42.380 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:7031/api/orders - null null
+2025-03-17 12:01:42.380 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:01:42.380 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:7031/api/orders - 204 null null 0.699ms
+2025-03-17 12:01:42.382 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/orders - application/json 33
+2025-03-17 12:01:42.382 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:01:42.388 +05:30 [INF] Handling POST request for /api/orders
+2025-03-17 12:01:42.388 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.PlaceOrder (InventoryManagement)'
+2025-03-17 12:01:42.397 +05:30 [INF] Route matched with {action = "PlaceOrder", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PlaceOrder(System.Collections.Generic.List`1[InventoryManagement.Models.OrderItem]) on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-17 12:01:42.411 +05:30 [INF] Received request to place an order with 1 items.
+2025-03-17 12:01:42.421 +05:30 [INF] Starting to place order with 1 items.
+2025-03-17 12:01:42.430 +05:30 [INF] Fetching product with ID 1.
+2025-03-17 12:01:42.436 +05:30 [INF] Updating product with ID 1.
+2025-03-17 12:01:42.441 +05:30 [INF] Product with ID 1 updated successfully.
+2025-03-17 12:01:42.568 +05:30 [INF] Order with ID 4 created and fulfilled successfully.
+2025-03-17 12:01:42.571 +05:30 [INF] Starting to send notification with message: Order Fulfilled.
+2025-03-17 12:01:42.589 +05:30 [INF] Starting to send email to anonymous.rast@yopmail.com.
+2025-03-17 12:01:42.635 +05:30 [INF] Sending email with subject: Order Confirmation.
+2025-03-17 12:01:46.693 +05:30 [INF] Email sent successfully to anonymous.rast@yopmail.com.
+2025-03-17 12:01:46.695 +05:30 [INF] Notification sent successfully.
+2025-03-17 12:01:46.697 +05:30 [INF] Notification sent for order fulfillment.
+2025-03-17 12:01:46.700 +05:30 [INF] Order placed successfully with ID 4.
+2025-03-17 12:01:46.701 +05:30 [INF] Executing OkObjectResult, writing value of type 'InventoryManagement.Models.Order'.
+2025-03-17 12:01:46.702 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.PlaceOrder (InventoryManagement) in 4304.6447ms
+2025-03-17 12:01:46.702 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.PlaceOrder (InventoryManagement)'
+2025-03-17 12:01:46.705 +05:30 [INF] Completed POST request for /api/orders
+2025-03-17 12:01:46.707 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/orders - 200 null application/json; charset=utf-8 4324.8207ms
+2025-03-17 12:01:46.710 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/orders - null null
+2025-03-17 12:01:46.710 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:01:46.714 +05:30 [INF] Handling GET request for /api/orders
+2025-03-17 12:01:46.714 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-17 12:01:46.714 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-17 12:01:46.721 +05:30 [INF] Received request to get all orders.
+2025-03-17 12:01:46.723 +05:30 [INF] Fetching all orders.
+2025-03-17 12:01:46.725 +05:30 [INF] Fetching all orders.
+2025-03-17 12:01:46.728 +05:30 [INF] Fetched 4 orders.
+2025-03-17 12:01:46.729 +05:30 [INF] Successfully retrieved 4 orders.
+2025-03-17 12:01:46.730 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-17 12:01:46.730 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 15.8478ms
+2025-03-17 12:01:46.730 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-17 12:01:46.732 +05:30 [INF] Completed GET request for /api/orders
+2025-03-17 12:01:46.732 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/orders - 200 null application/json; charset=utf-8 22.2247ms
+2025-03-17 12:01:57.633 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:7031/api/orders/cancel/1 - null null
+2025-03-17 12:01:57.634 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:01:57.634 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:7031/api/orders/cancel/1 - 204 null null 0.6014ms
+2025-03-17 12:01:57.636 +05:30 [INF] Request starting HTTP/1.1 DELETE http://localhost:7031/api/orders/cancel/1 - null null
+2025-03-17 12:01:57.637 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:01:57.640 +05:30 [INF] Handling DELETE request for /api/orders/cancel/1
+2025-03-17 12:01:57.640 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement)'
+2025-03-17 12:01:57.653 +05:30 [INF] Route matched with {action = "CancelOrder", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CancelOrder(Int32) on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-17 12:01:57.656 +05:30 [INF] Received request to cancel order with ID 1.
+2025-03-17 12:01:57.660 +05:30 [INF] Starting to cancel order with ID 1.
+2025-03-17 12:01:57.663 +05:30 [INF] Fetching product with ID 1.
+2025-03-17 12:01:57.665 +05:30 [INF] Restored 20 of product Product A to stock.
+2025-03-17 12:01:57.667 +05:30 [INF] Order with ID 1 canceled successfully.
+2025-03-17 12:01:57.669 +05:30 [INF] Order with ID 1 canceled successfully.
+2025-03-17 12:01:57.669 +05:30 [INF] Executing OkObjectResult, writing value of type 'InventoryManagement.Models.Response'.
+2025-03-17 12:01:57.671 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement) in 18.3291ms
+2025-03-17 12:01:57.671 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement)'
+2025-03-17 12:01:57.673 +05:30 [INF] Completed DELETE request for /api/orders/cancel/1
+2025-03-17 12:01:57.673 +05:30 [INF] Request finished HTTP/1.1 DELETE http://localhost:7031/api/orders/cancel/1 - 200 null application/json; charset=utf-8 36.6896ms
+2025-03-17 12:01:57.675 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/orders - null null
+2025-03-17 12:01:57.675 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:01:57.677 +05:30 [INF] Handling GET request for /api/orders
+2025-03-17 12:01:57.678 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-17 12:01:57.678 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-17 12:01:57.680 +05:30 [INF] Received request to get all orders.
+2025-03-17 12:01:57.681 +05:30 [INF] Fetching all orders.
+2025-03-17 12:01:57.683 +05:30 [INF] Fetching all orders.
+2025-03-17 12:01:57.685 +05:30 [INF] Fetched 3 orders.
+2025-03-17 12:01:57.687 +05:30 [INF] Successfully retrieved 3 orders.
+2025-03-17 12:01:57.687 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-17 12:01:57.687 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 9.3599ms
+2025-03-17 12:01:57.687 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-17 12:01:57.690 +05:30 [INF] Completed GET request for /api/orders
+2025-03-17 12:01:57.690 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/orders - 200 null application/json; charset=utf-8 15.2651ms
+2025-03-17 12:02:00.881 +05:30 [INF] Request starting HTTP/1.1 DELETE http://localhost:7031/api/orders/cancel/1 - null null
+2025-03-17 12:02:00.882 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:02:00.889 +05:30 [INF] Handling DELETE request for /api/orders/cancel/1
+2025-03-17 12:02:00.889 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement)'
+2025-03-17 12:02:00.890 +05:30 [INF] Route matched with {action = "CancelOrder", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CancelOrder(Int32) on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-17 12:02:00.896 +05:30 [INF] Received request to cancel order with ID 1.
+2025-03-17 12:02:00.902 +05:30 [INF] Starting to cancel order with ID 1.
+2025-03-17 12:02:00.918 +05:30 [WRN] Order with ID 1 cannot be canceled because it does not exist or has already been fulfilled.
+2025-03-17 12:02:00.924 +05:30 [WRN] Failed to cancel order with ID 1: Order cannot be canceled because it does not exist or has already been fulfilled.
+2025-03-17 12:02:00.925 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2025-03-17 12:02:00.925 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement) in 35.4229ms
+2025-03-17 12:02:00.925 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement)'
+2025-03-17 12:02:00.928 +05:30 [INF] Completed DELETE request for /api/orders/cancel/1
+2025-03-17 12:02:00.929 +05:30 [INF] Request finished HTTP/1.1 DELETE http://localhost:7031/api/orders/cancel/1 - 400 null text/plain; charset=utf-8 47.3199ms
+2025-03-17 12:02:03.745 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:7031/api/orders/cancel/2 - null null
+2025-03-17 12:02:03.745 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:02:03.745 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:7031/api/orders/cancel/2 - 204 null null 0.5661ms
+2025-03-17 12:02:03.747 +05:30 [INF] Request starting HTTP/1.1 DELETE http://localhost:7031/api/orders/cancel/2 - null null
+2025-03-17 12:02:03.747 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:02:03.752 +05:30 [INF] Handling DELETE request for /api/orders/cancel/2
+2025-03-17 12:02:03.752 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement)'
+2025-03-17 12:02:03.753 +05:30 [INF] Route matched with {action = "CancelOrder", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CancelOrder(Int32) on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-17 12:02:03.758 +05:30 [INF] Received request to cancel order with ID 2.
+2025-03-17 12:02:03.762 +05:30 [INF] Starting to cancel order with ID 2.
+2025-03-17 12:02:03.767 +05:30 [INF] Fetching product with ID 2.
+2025-03-17 12:02:03.771 +05:30 [INF] Restored 50 of product Product B to stock.
+2025-03-17 12:02:03.776 +05:30 [INF] Order with ID 2 canceled successfully.
+2025-03-17 12:02:03.781 +05:30 [INF] Order with ID 2 canceled successfully.
+2025-03-17 12:02:03.781 +05:30 [INF] Executing OkObjectResult, writing value of type 'InventoryManagement.Models.Response'.
+2025-03-17 12:02:03.781 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement) in 28.7313ms
+2025-03-17 12:02:03.781 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement)'
+2025-03-17 12:02:03.786 +05:30 [INF] Completed DELETE request for /api/orders/cancel/2
+2025-03-17 12:02:03.787 +05:30 [INF] Request finished HTTP/1.1 DELETE http://localhost:7031/api/orders/cancel/2 - 200 null application/json; charset=utf-8 39.9157ms
+2025-03-17 12:02:03.790 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/orders - null null
+2025-03-17 12:02:03.791 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:02:03.796 +05:30 [INF] Handling GET request for /api/orders
+2025-03-17 12:02:03.796 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-17 12:02:03.797 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-17 12:02:03.801 +05:30 [INF] Received request to get all orders.
+2025-03-17 12:02:03.807 +05:30 [INF] Fetching all orders.
+2025-03-17 12:02:03.812 +05:30 [INF] Fetching all orders.
+2025-03-17 12:02:03.817 +05:30 [INF] Fetched 2 orders.
+2025-03-17 12:02:03.822 +05:30 [INF] Successfully retrieved 2 orders.
+2025-03-17 12:02:03.822 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-17 12:02:03.823 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 26.1639ms
+2025-03-17 12:02:03.823 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-17 12:02:03.827 +05:30 [INF] Completed GET request for /api/orders
+2025-03-17 12:02:03.827 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/orders - 200 null application/json; charset=utf-8 37.3143ms
+2025-03-17 12:02:09.137 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:7031/api/orders/cancel/3 - null null
+2025-03-17 12:02:09.137 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:02:09.137 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:7031/api/orders/cancel/3 - 204 null null 0.7284ms
+2025-03-17 12:02:09.141 +05:30 [INF] Request starting HTTP/1.1 DELETE http://localhost:7031/api/orders/cancel/3 - null null
+2025-03-17 12:02:09.141 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:02:09.146 +05:30 [INF] Handling DELETE request for /api/orders/cancel/3
+2025-03-17 12:02:09.146 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement)'
+2025-03-17 12:02:09.146 +05:30 [INF] Route matched with {action = "CancelOrder", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CancelOrder(Int32) on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-17 12:02:09.149 +05:30 [INF] Received request to cancel order with ID 3.
+2025-03-17 12:02:09.152 +05:30 [INF] Starting to cancel order with ID 3.
+2025-03-17 12:02:09.155 +05:30 [INF] Fetching product with ID 3.
+2025-03-17 12:02:09.158 +05:30 [INF] Restored 50 of product Product C to stock.
+2025-03-17 12:02:09.161 +05:30 [INF] Order with ID 3 canceled successfully.
+2025-03-17 12:02:09.163 +05:30 [INF] Order with ID 3 canceled successfully.
+2025-03-17 12:02:09.164 +05:30 [INF] Executing OkObjectResult, writing value of type 'InventoryManagement.Models.Response'.
+2025-03-17 12:02:09.164 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement) in 17.7441ms
+2025-03-17 12:02:09.164 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement)'
+2025-03-17 12:02:09.167 +05:30 [INF] Completed DELETE request for /api/orders/cancel/3
+2025-03-17 12:02:09.167 +05:30 [INF] Request finished HTTP/1.1 DELETE http://localhost:7031/api/orders/cancel/3 - 200 null application/json; charset=utf-8 26.1404ms
+2025-03-17 12:02:09.169 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/orders - null null
+2025-03-17 12:02:09.169 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:02:09.172 +05:30 [INF] Handling GET request for /api/orders
+2025-03-17 12:02:09.172 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-17 12:02:09.172 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-17 12:02:09.175 +05:30 [INF] Received request to get all orders.
+2025-03-17 12:02:09.178 +05:30 [INF] Fetching all orders.
+2025-03-17 12:02:09.180 +05:30 [INF] Fetching all orders.
+2025-03-17 12:02:09.183 +05:30 [INF] Fetched 1 orders.
+2025-03-17 12:02:09.186 +05:30 [INF] Successfully retrieved 1 orders.
+2025-03-17 12:02:09.186 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-17 12:02:09.186 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 13.7234ms
+2025-03-17 12:02:09.186 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-17 12:02:09.189 +05:30 [INF] Completed GET request for /api/orders
+2025-03-17 12:02:09.189 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/orders - 200 null application/json; charset=utf-8 20.0375ms
+2025-03-17 12:02:13.371 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:7031/api/orders/cancel/4 - null null
+2025-03-17 12:02:13.371 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:02:13.371 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:7031/api/orders/cancel/4 - 204 null null 0.5788ms
+2025-03-17 12:02:13.375 +05:30 [INF] Request starting HTTP/1.1 DELETE http://localhost:7031/api/orders/cancel/4 - null null
+2025-03-17 12:02:13.375 +05:30 [INF] CORS policy execution successful.
+2025-03-17 12:02:13.380 +05:30 [INF] Handling DELETE request for /api/orders/cancel/4
+2025-03-17 12:02:13.380 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement)'
+2025-03-17 12:02:13.381 +05:30 [INF] Route matched with {action = "CancelOrder", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CancelOrder(Int32) on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-17 12:02:13.385 +05:30 [INF] Received request to cancel order with ID 4.
+2025-03-17 12:02:13.390 +05:30 [INF] Starting to cancel order with ID 4.
+2025-03-17 12:02:13.394 +05:30 [WRN] Order with ID 4 cannot be canceled because it does not exist or has already been fulfilled.
+2025-03-17 12:02:13.398 +05:30 [WRN] Failed to cancel order with ID 4: Order cannot be canceled because it does not exist or has already been fulfilled.
+2025-03-17 12:02:13.398 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2025-03-17 12:02:13.398 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement) in 17.5453ms
+2025-03-17 12:02:13.398 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.CancelOrder (InventoryManagement)'
+2025-03-17 12:02:13.401 +05:30 [INF] Completed DELETE request for /api/orders/cancel/4
+2025-03-17 12:02:13.401 +05:30 [INF] Request finished HTTP/1.1 DELETE http://localhost:7031/api/orders/cancel/4 - 400 null text/plain; charset=utf-8 26.791ms

@@ -1,0 +1,584 @@
+2025-03-28 14:28:37.299 +05:30 [INF] Now listening on: http://localhost:7031
+2025-03-28 14:28:37.361 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-03-28 14:28:37.364 +05:30 [INF] Hosting environment: Development
+2025-03-28 14:28:37.366 +05:30 [INF] Content root path: C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement
+2025-03-28 14:28:37.707 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger - null null
+2025-03-28 14:28:37.889 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger - 301 0 null 190.3811ms
+2025-03-28 14:28:37.891 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 14:28:37.927 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 36.0817ms
+2025-03-28 14:28:37.936 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-bundle.js - null null
+2025-03-28 14:28:37.936 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-standalone-preset.js - null null
+2025-03-28 14:28:37.936 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 14:28:37.937 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui.css - null null
+2025-03-28 14:28:37.939 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 2.504ms
+2025-03-28 14:28:37.940 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 14:28:37.990 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-03-28 14:28:37.990 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-03-28 14:28:37.990 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-03-28 14:28:37.991 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 55.5104ms
+2025-03-28 14:28:37.991 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui.css - 200 152034 text/css 54.3739ms
+2025-03-28 14:28:37.991 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 55.494ms
+2025-03-28 14:28:37.999 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 58.6746ms
+2025-03-28 14:28:38.279 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 14:28:38.293 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.3606ms
+2025-03-28 14:28:38.326 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/favicon-32x32.png - null null
+2025-03-28 14:28:38.327 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-03-28 14:28:38.327 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/favicon-32x32.png - 200 628 image/png 1.0767ms
+2025-03-28 14:37:53.380 +05:30 [INF] User profile is available. Using 'C:\Users\shubham.rastogi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-03-28 14:37:53.558 +05:30 [INF] Now listening on: http://localhost:7031
+2025-03-28 14:37:53.590 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-03-28 14:37:53.592 +05:30 [INF] Hosting environment: Development
+2025-03-28 14:37:53.593 +05:30 [INF] Content root path: C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement
+2025-03-28 14:37:54.135 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 14:37:54.299 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 170.4636ms
+2025-03-28 14:37:54.300 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 14:37:54.302 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 1.43ms
+2025-03-28 14:37:54.303 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 14:37:54.362 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 58.8821ms
+2025-03-28 14:37:54.475 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 14:37:54.480 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 4.7392ms
+2025-03-28 14:41:44.409 +05:30 [INF] User profile is available. Using 'C:\Users\shubham.rastogi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-03-28 14:41:44.588 +05:30 [INF] Now listening on: http://localhost:7031
+2025-03-28 14:41:44.622 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-03-28 14:41:44.624 +05:30 [INF] Hosting environment: Development
+2025-03-28 14:41:44.626 +05:30 [INF] Content root path: C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement
+2025-03-28 14:41:45.220 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 14:41:45.362 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 146.1361ms
+2025-03-28 14:41:45.366 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 14:41:45.366 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 14:41:45.369 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 4.5047ms
+2025-03-28 14:41:45.403 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 37.9096ms
+2025-03-28 14:41:45.430 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 14:41:45.435 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 4.8467ms
+2025-03-28 14:42:11.313 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/orders - null null
+2025-03-28 14:42:11.394 +05:30 [INF] Handling GET request for /api/orders
+2025-03-28 14:42:11.395 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-28 14:42:11.414 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-28 14:42:11.420 +05:30 [INF] Received request to get all orders.
+2025-03-28 14:42:11.423 +05:30 [INF] Fetching all orders.
+2025-03-28 14:42:11.425 +05:30 [INF] Fetching all orders.
+2025-03-28 14:42:11.428 +05:30 [INF] Fetched 3 orders.
+2025-03-28 14:42:11.430 +05:30 [INF] Successfully retrieved 3 orders.
+2025-03-28 14:42:11.434 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-28 14:42:11.442 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 25.8342ms
+2025-03-28 14:42:11.442 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-28 14:42:11.446 +05:30 [INF] Completed GET request for /api/orders
+2025-03-28 14:42:11.446 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/orders - 200 null application/json; charset=utf-8 135.0682ms
+2025-03-28 14:43:01.357 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/auth/login - application/json 50
+2025-03-28 14:43:01.361 +05:30 [INF] CORS policy execution failed.
+2025-03-28 14:43:01.361 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 14:43:01.365 +05:30 [INF] Handling POST request for /api/auth/login
+2025-03-28 14:43:01.365 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 14:43:01.377 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(InventoryManagement.Controllers.LoginModel) on controller InventoryManagement.Controllers.AuthController (InventoryManagement).
+2025-03-28 14:43:01.387 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'System.String'.
+2025-03-28 14:43:01.388 +05:30 [INF] Executed action InventoryManagement.Controllers.AuthController.Login (InventoryManagement) in 11.2073ms
+2025-03-28 14:43:01.388 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 14:43:01.391 +05:30 [INF] Completed POST request for /api/auth/login
+2025-03-28 14:43:01.391 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/auth/login - 401 null text/plain; charset=utf-8 34.0482ms
+2025-03-28 14:44:06.908 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/auth/login - application/json 51
+2025-03-28 14:44:06.912 +05:30 [INF] CORS policy execution failed.
+2025-03-28 14:44:06.912 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 14:44:06.919 +05:30 [INF] Handling POST request for /api/auth/login
+2025-03-28 14:44:06.919 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 14:44:06.919 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(InventoryManagement.Controllers.LoginModel) on controller InventoryManagement.Controllers.AuthController (InventoryManagement).
+2025-03-28 14:44:06.921 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'System.String'.
+2025-03-28 14:44:06.921 +05:30 [INF] Executed action InventoryManagement.Controllers.AuthController.Login (InventoryManagement) in 1.2459ms
+2025-03-28 14:44:06.921 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 14:44:06.923 +05:30 [INF] Completed POST request for /api/auth/login
+2025-03-28 14:44:06.923 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/auth/login - 401 null text/plain; charset=utf-8 15.7332ms
+2025-03-28 14:44:12.406 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 14:44:12.426 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 20.0351ms
+2025-03-28 14:44:12.440 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 14:44:12.442 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 14:44:12.443 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 0.4051ms
+2025-03-28 14:44:12.459 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 18.4292ms
+2025-03-28 14:44:12.481 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 14:44:12.486 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 5.0817ms
+2025-03-28 14:44:16.671 +05:30 [INF] User profile is available. Using 'C:\Users\shubham.rastogi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-03-28 14:44:16.853 +05:30 [INF] Now listening on: http://localhost:7031
+2025-03-28 14:44:16.904 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-03-28 14:44:16.907 +05:30 [INF] Hosting environment: Development
+2025-03-28 14:44:16.910 +05:30 [INF] Content root path: C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement
+2025-03-28 14:44:17.559 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 14:44:17.695 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 142.1869ms
+2025-03-28 14:44:17.700 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 14:44:17.700 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 14:44:17.704 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 4.4001ms
+2025-03-28 14:44:17.739 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 38.767ms
+2025-03-28 14:44:17.763 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 14:44:17.769 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.489ms
+2025-03-28 14:45:44.231 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/auth/login - application/json 57
+2025-03-28 14:45:44.239 +05:30 [INF] CORS policy execution failed.
+2025-03-28 14:45:44.239 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 14:45:44.313 +05:30 [INF] Handling POST request for /api/auth/login
+2025-03-28 14:45:44.314 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 14:45:44.335 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(InventoryManagement.Controllers.LoginModel) on controller InventoryManagement.Controllers.AuthController (InventoryManagement).
+2025-03-28 14:46:36.849 +05:30 [INF] User profile is available. Using 'C:\Users\shubham.rastogi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-03-28 14:46:37.024 +05:30 [INF] Now listening on: http://localhost:7031
+2025-03-28 14:46:37.064 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-03-28 14:46:37.066 +05:30 [INF] Hosting environment: Development
+2025-03-28 14:46:37.068 +05:30 [INF] Content root path: C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement
+2025-03-28 14:46:37.341 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 14:46:37.481 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 150.1825ms
+2025-03-28 14:46:37.485 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 14:46:37.485 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 14:46:37.488 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 3.6243ms
+2025-03-28 14:46:37.516 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 31.6193ms
+2025-03-28 14:46:37.541 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 14:46:37.546 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 5.0799ms
+2025-03-28 14:46:58.487 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/auth/login - application/json 57
+2025-03-28 14:46:58.494 +05:30 [INF] CORS policy execution failed.
+2025-03-28 14:46:58.494 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 14:46:58.556 +05:30 [INF] Handling POST request for /api/auth/login
+2025-03-28 14:46:58.557 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 14:46:58.571 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(InventoryManagement.Controllers.LoginModel) on controller InventoryManagement.Controllers.AuthController (InventoryManagement).
+2025-03-28 14:47:25.345 +05:30 [INF] User profile is available. Using 'C:\Users\shubham.rastogi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-03-28 14:47:25.509 +05:30 [INF] Now listening on: http://localhost:7031
+2025-03-28 14:47:25.539 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-03-28 14:47:25.542 +05:30 [INF] Hosting environment: Development
+2025-03-28 14:47:25.543 +05:30 [INF] Content root path: C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement
+2025-03-28 14:47:26.000 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 14:47:26.148 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 153.0595ms
+2025-03-28 14:47:26.150 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 14:47:26.150 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 14:47:26.153 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 3.2743ms
+2025-03-28 14:47:26.185 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 35.1511ms
+2025-03-28 14:47:26.207 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 14:47:26.215 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 7.9158ms
+2025-03-28 14:47:28.590 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 14:47:28.596 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 6.3884ms
+2025-03-28 14:47:28.611 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-bundle.js - null null
+2025-03-28 14:47:28.612 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 14:47:28.612 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-standalone-preset.js - null null
+2025-03-28 14:47:28.612 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 0.1791ms
+2025-03-28 14:47:28.613 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 14:47:28.613 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui.css - null null
+2025-03-28 14:47:28.643 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-03-28 14:47:28.643 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-03-28 14:47:28.644 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 32.1119ms
+2025-03-28 14:47:28.644 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui.css - 200 152034 text/css 31.592ms
+2025-03-28 14:47:28.648 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 35.1683ms
+2025-03-28 14:47:28.668 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-03-28 14:47:28.668 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 56.9067ms
+2025-03-28 14:47:28.710 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 14:47:28.710 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/favicon-32x32.png - null null
+2025-03-28 14:47:28.711 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-03-28 14:47:28.711 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/favicon-32x32.png - 200 628 image/png 0.4907ms
+2025-03-28 14:47:28.712 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 2.1684ms
+2025-03-28 14:47:50.327 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/auth/login - application/json 57
+2025-03-28 14:47:50.342 +05:30 [INF] CORS policy execution failed.
+2025-03-28 14:47:50.342 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 14:47:50.404 +05:30 [INF] Handling POST request for /api/auth/login
+2025-03-28 14:47:50.405 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 14:47:50.421 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(InventoryManagement.Controllers.LoginModel) on controller InventoryManagement.Controllers.AuthController (InventoryManagement).
+2025-03-28 14:47:50.467 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-03-28 14:47:50.470 +05:30 [INF] Executed action InventoryManagement.Controllers.AuthController.Login (InventoryManagement) in 47.8513ms
+2025-03-28 14:47:50.470 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 14:47:50.472 +05:30 [INF] Completed POST request for /api/auth/login
+2025-03-28 14:47:50.472 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/auth/login - 200 null application/json; charset=utf-8 145.5655ms
+2025-03-28 14:51:06.082 +05:30 [INF] User profile is available. Using 'C:\Users\shubham.rastogi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-03-28 14:51:06.265 +05:30 [INF] Now listening on: http://localhost:7031
+2025-03-28 14:51:06.302 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-03-28 14:51:06.304 +05:30 [INF] Hosting environment: Development
+2025-03-28 14:51:06.306 +05:30 [INF] Content root path: C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement
+2025-03-28 14:51:06.882 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 14:51:07.029 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 153.063ms
+2025-03-28 14:51:07.034 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 14:51:07.034 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 14:51:07.037 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 3.5283ms
+2025-03-28 14:51:07.066 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 31.5075ms
+2025-03-28 14:51:07.171 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 14:51:07.176 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 5.2025ms
+2025-03-28 14:51:12.287 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/orders - null null
+2025-03-28 14:51:12.352 +05:30 [INF] Handling GET request for /api/orders
+2025-03-28 14:51:12.353 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-28 14:51:12.370 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-28 14:51:12.379 +05:30 [INF] Received request to get all orders.
+2025-03-28 14:51:12.382 +05:30 [INF] Fetching all orders.
+2025-03-28 14:51:12.386 +05:30 [INF] Fetching all orders.
+2025-03-28 14:51:12.389 +05:30 [INF] Fetched 3 orders.
+2025-03-28 14:51:12.393 +05:30 [INF] Successfully retrieved 3 orders.
+2025-03-28 14:51:12.401 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-28 14:51:12.416 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 42.7578ms
+2025-03-28 14:51:12.416 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-28 14:51:12.419 +05:30 [INF] Completed GET request for /api/orders
+2025-03-28 14:51:12.419 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/orders - 200 null application/json; charset=utf-8 132.2426ms
+2025-03-28 14:51:20.573 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 14:51:20.579 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 6.0624ms
+2025-03-28 14:51:20.593 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui.css - null null
+2025-03-28 14:51:20.600 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-bundle.js - null null
+2025-03-28 14:51:20.601 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-standalone-preset.js - null null
+2025-03-28 14:51:20.601 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 14:51:20.602 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 0.3629ms
+2025-03-28 14:51:20.606 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 14:51:20.633 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-03-28 14:51:20.633 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-03-28 14:51:20.644 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui.css - 200 152034 text/css 50.6045ms
+2025-03-28 14:51:20.644 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 43.2999ms
+2025-03-28 14:51:20.657 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-03-28 14:51:20.657 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 58.0596ms
+2025-03-28 14:51:20.658 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 52.0848ms
+2025-03-28 14:51:20.713 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/favicon-32x32.png - null null
+2025-03-28 14:51:20.713 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 14:51:20.714 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-03-28 14:51:20.714 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/favicon-32x32.png - 200 628 image/png 0.6543ms
+2025-03-28 14:51:20.716 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 2.9269ms
+2025-03-28 14:51:40.326 +05:30 [INF] User profile is available. Using 'C:\Users\shubham.rastogi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-03-28 14:51:40.509 +05:30 [INF] Now listening on: http://localhost:7031
+2025-03-28 14:51:40.547 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-03-28 14:51:40.551 +05:30 [INF] Hosting environment: Development
+2025-03-28 14:51:40.554 +05:30 [INF] Content root path: C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement
+2025-03-28 14:51:41.201 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 14:51:41.344 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 150.8473ms
+2025-03-28 14:51:41.348 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 14:51:41.348 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 14:51:41.351 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 3.4058ms
+2025-03-28 14:51:41.383 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 35.25ms
+2025-03-28 14:51:41.482 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 14:51:41.488 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 5.6741ms
+2025-03-28 14:51:42.711 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 14:51:42.723 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 12.5188ms
+2025-03-28 14:51:42.743 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui.css - null null
+2025-03-28 14:51:42.749 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-bundle.js - null null
+2025-03-28 14:51:42.749 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-standalone-preset.js - null null
+2025-03-28 14:51:42.749 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 14:51:42.753 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 4.1003ms
+2025-03-28 14:51:42.756 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 14:51:42.798 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.5344ms
+2025-03-28 14:51:42.801 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-03-28 14:51:42.803 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-03-28 14:51:42.805 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui.css - 200 152034 text/css 61.5814ms
+2025-03-28 14:51:42.805 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 57.2461ms
+2025-03-28 14:51:42.810 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-03-28 14:51:42.810 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 62.3055ms
+2025-03-28 14:51:42.856 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 14:51:42.856 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/favicon-32x32.png - null null
+2025-03-28 14:51:42.857 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-03-28 14:51:42.857 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/favicon-32x32.png - 200 628 image/png 0.5244ms
+2025-03-28 14:51:42.858 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 1.9087ms
+2025-03-28 14:51:47.367 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/orders - null null
+2025-03-28 14:51:47.453 +05:30 [INF] Handling GET request for /api/orders
+2025-03-28 14:51:47.454 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-28 14:51:47.469 +05:30 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-28 14:51:47.477 +05:30 [INF] Received request to get all orders.
+2025-03-28 14:51:47.479 +05:30 [INF] Fetching all orders.
+2025-03-28 14:51:47.483 +05:30 [INF] Fetching all orders.
+2025-03-28 14:51:47.487 +05:30 [INF] Fetched 3 orders.
+2025-03-28 14:51:47.489 +05:30 [INF] Successfully retrieved 3 orders.
+2025-03-28 14:51:47.493 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Order, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-28 14:51:47.506 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement) in 34.8465ms
+2025-03-28 14:51:47.506 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.GetAllOrders (InventoryManagement)'
+2025-03-28 14:51:47.509 +05:30 [INF] Completed GET request for /api/orders
+2025-03-28 14:51:47.509 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/orders - 200 null application/json; charset=utf-8 142.3757ms
+2025-03-28 14:52:02.014 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/orders - application/json 50
+2025-03-28 14:52:02.018 +05:30 [INF] CORS policy execution failed.
+2025-03-28 14:52:02.019 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 14:52:02.024 +05:30 [INF] Handling POST request for /api/orders
+2025-03-28 14:52:02.024 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.OrderController.PlaceOrder (InventoryManagement)'
+2025-03-28 14:52:02.033 +05:30 [INF] Route matched with {action = "PlaceOrder", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PlaceOrder(System.Collections.Generic.List`1[InventoryManagement.Models.OrderItem]) on controller InventoryManagement.Controllers.OrderController (InventoryManagement).
+2025-03-28 14:52:02.056 +05:30 [INF] Received request to place an order with 1 items.
+2025-03-28 14:52:02.061 +05:30 [INF] Starting to place order with 1 items.
+2025-03-28 14:52:02.065 +05:30 [INF] Fetching product with ID 2.
+2025-03-28 14:52:02.068 +05:30 [INF] Updating product with ID 2.
+2025-03-28 14:52:02.071 +05:30 [INF] Product with ID 2 updated successfully.
+2025-03-28 14:52:02.185 +05:30 [INF] Order with ID 4 created and fulfilled successfully.
+2025-03-28 14:52:02.192 +05:30 [INF] Starting to send notification with message: Order Fulfilled.
+2025-03-28 14:52:02.232 +05:30 [INF] Starting to send email to anonymous.rast@yopmail.com.
+2025-03-28 14:52:02.268 +05:30 [INF] Sending email with subject: Order Confirmation.
+2025-03-28 14:52:06.211 +05:30 [INF] Email sent successfully to anonymous.rast@yopmail.com.
+2025-03-28 14:52:06.217 +05:30 [INF] Notification sent successfully.
+2025-03-28 14:52:06.221 +05:30 [INF] Notification sent for order fulfillment.
+2025-03-28 14:52:06.226 +05:30 [INF] Order placed successfully with ID 4.
+2025-03-28 14:52:06.229 +05:30 [INF] Executing OkObjectResult, writing value of type 'InventoryManagement.Models.Order'.
+2025-03-28 14:52:06.231 +05:30 [INF] Executed action InventoryManagement.Controllers.OrderController.PlaceOrder (InventoryManagement) in 4197.825ms
+2025-03-28 14:52:06.232 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.OrderController.PlaceOrder (InventoryManagement)'
+2025-03-28 14:52:06.235 +05:30 [INF] Completed POST request for /api/orders
+2025-03-28 14:52:06.236 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/orders - 200 null application/json; charset=utf-8 4222.3241ms
+2025-03-28 15:04:17.392 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/products - null null
+2025-03-28 15:04:17.401 +05:30 [INF] Handling GET request for /api/products
+2025-03-28 15:04:17.401 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-28 15:04:17.405 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-28 15:04:17.410 +05:30 [INF] Received request to get all products.
+2025-03-28 15:04:17.413 +05:30 [INF] Fetching all products.
+2025-03-28 15:04:17.416 +05:30 [INF] Fetching all products.
+2025-03-28 15:04:17.419 +05:30 [INF] Fetched 3 products.
+2025-03-28 15:04:17.420 +05:30 [INF] Successfully retrieved 3 products.
+2025-03-28 15:04:17.420 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-28 15:04:17.421 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 16.1883ms
+2025-03-28 15:04:17.421 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-28 15:04:17.423 +05:30 [INF] Completed GET request for /api/products
+2025-03-28 15:04:17.423 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/products - 200 null application/json; charset=utf-8 31.835ms
+2025-03-28 15:24:32.269 +05:30 [INF] User profile is available. Using 'C:\Users\shubham.rastogi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-03-28 15:24:32.436 +05:30 [INF] Now listening on: http://localhost:7031
+2025-03-28 15:24:32.476 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-03-28 15:24:32.479 +05:30 [INF] Hosting environment: Development
+2025-03-28 15:24:32.481 +05:30 [INF] Content root path: C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement
+2025-03-28 15:24:33.165 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 15:24:33.306 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 148.9907ms
+2025-03-28 15:24:33.309 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 15:24:33.309 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 15:24:33.311 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 3.8629ms
+2025-03-28 15:24:33.339 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 31.7486ms
+2025-03-28 15:24:33.437 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 15:24:33.444 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.5021ms
+2025-03-28 15:24:42.169 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/products - null null
+2025-03-28 15:24:42.248 +05:30 [INF] Handling GET request for /api/products
+2025-03-28 15:24:42.248 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-28 15:24:42.266 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-28 15:24:42.272 +05:30 [INF] Received request to get all products.
+2025-03-28 15:24:42.275 +05:30 [INF] Fetching all products.
+2025-03-28 15:24:42.277 +05:30 [INF] Fetching all products.
+2025-03-28 15:24:42.280 +05:30 [INF] Fetched 3 products.
+2025-03-28 15:24:42.281 +05:30 [INF] Successfully retrieved 3 products.
+2025-03-28 15:24:42.285 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-28 15:24:42.291 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 21.6081ms
+2025-03-28 15:24:42.292 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-28 15:24:42.294 +05:30 [INF] Completed GET request for /api/products
+2025-03-28 15:24:42.294 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/products - 200 null application/json; charset=utf-8 125.454ms
+2025-03-28 15:25:03.913 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/products - application/json 71
+2025-03-28 15:25:03.920 +05:30 [INF] CORS policy execution failed.
+2025-03-28 15:25:03.920 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 15:25:03.938 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-03-28 15:25:03.941 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-03-28 15:25:03.942 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/products - 401 0 null 29.0148ms
+2025-03-28 15:25:29.651 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/auth/login - application/json 60
+2025-03-28 15:25:29.655 +05:30 [INF] CORS policy execution failed.
+2025-03-28 15:25:29.655 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 15:25:29.660 +05:30 [INF] Handling POST request for /api/auth/login
+2025-03-28 15:25:29.660 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 15:25:29.664 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(InventoryManagement.Models.LoginModel) on controller InventoryManagement.Controllers.AuthController (InventoryManagement).
+2025-03-28 15:25:29.705 +05:30 [INF] Generated JWT for user: adminuser
+2025-03-28 15:25:29.706 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-03-28 15:25:29.708 +05:30 [INF] Executed action InventoryManagement.Controllers.AuthController.Login (InventoryManagement) in 43.3235ms
+2025-03-28 15:25:29.708 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 15:25:29.710 +05:30 [INF] Completed POST request for /api/auth/login
+2025-03-28 15:25:29.710 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/auth/login - 200 null application/json; charset=utf-8 58.9387ms
+2025-03-28 15:25:37.607 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/products - application/json 71
+2025-03-28 15:25:37.608 +05:30 [INF] CORS policy execution failed.
+2025-03-28 15:25:37.608 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 15:25:37.609 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-03-28 15:25:37.609 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-03-28 15:25:37.609 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/products - 401 0 null 1.8807ms
+2025-03-28 15:25:50.558 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/products - application/json 71
+2025-03-28 15:25:50.558 +05:30 [INF] CORS policy execution failed.
+2025-03-28 15:25:50.558 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 15:25:50.558 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-03-28 15:25:50.559 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-03-28 15:25:50.559 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/products - 401 0 null 0.7079ms
+2025-03-28 17:12:47.374 +05:30 [INF] User profile is available. Using 'C:\Users\shubham.rastogi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-03-28 17:12:47.539 +05:30 [INF] Now listening on: http://localhost:7031
+2025-03-28 17:12:47.573 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-03-28 17:12:47.576 +05:30 [INF] Hosting environment: Development
+2025-03-28 17:12:47.578 +05:30 [INF] Content root path: C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement
+2025-03-28 17:12:48.266 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 17:12:48.421 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 162.9807ms
+2025-03-28 17:12:48.429 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 17:12:48.433 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 4.6706ms
+2025-03-28 17:12:48.434 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 17:12:48.465 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 30.6768ms
+2025-03-28 17:12:48.519 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 17:12:48.527 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.9603ms
+2025-03-28 17:16:59.905 +05:30 [INF] User profile is available. Using 'C:\Users\shubham.rastogi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-03-28 17:17:00.108 +05:30 [INF] Now listening on: http://localhost:7031
+2025-03-28 17:17:00.137 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-03-28 17:17:00.140 +05:30 [INF] Hosting environment: Development
+2025-03-28 17:17:00.142 +05:30 [INF] Content root path: C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement
+2025-03-28 17:17:00.789 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 17:17:00.926 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 148.7598ms
+2025-03-28 17:17:00.930 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 17:17:00.932 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 1.9345ms
+2025-03-28 17:17:00.935 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 17:17:00.961 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 25.8521ms
+2025-03-28 17:17:01.123 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 17:17:01.134 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.1202ms
+2025-03-28 17:17:53.819 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/auth/login - application/json 60
+2025-03-28 17:17:53.823 +05:30 [INF] CORS policy execution failed.
+2025-03-28 17:17:53.824 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 17:17:53.892 +05:30 [INF] Handling POST request for /api/auth/login
+2025-03-28 17:17:53.892 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 17:17:53.906 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(InventoryManagement.Models.LoginModel) on controller InventoryManagement.Controllers.AuthController (InventoryManagement).
+2025-03-28 17:17:53.949 +05:30 [INF] Generated JWT for user: adminuser
+2025-03-28 17:17:53.954 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-03-28 17:17:53.958 +05:30 [INF] Executed action InventoryManagement.Controllers.AuthController.Login (InventoryManagement) in 50.1763ms
+2025-03-28 17:17:53.958 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 17:17:53.960 +05:30 [INF] Completed POST request for /api/auth/login
+2025-03-28 17:17:53.960 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/auth/login - 200 null application/json; charset=utf-8 143.5799ms
+2025-03-28 17:19:07.921 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/products - application/json 69
+2025-03-28 17:19:07.927 +05:30 [INF] CORS policy execution failed.
+2025-03-28 17:19:07.927 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 17:19:07.942 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-03-28 17:19:07.945 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-03-28 17:19:07.945 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/products - 401 0 null 24.5236ms
+2025-03-28 17:20:24.639 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/auth/login - application/json 60
+2025-03-28 17:20:24.641 +05:30 [INF] CORS policy execution failed.
+2025-03-28 17:20:24.641 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 17:20:24.643 +05:30 [INF] Handling POST request for /api/auth/login
+2025-03-28 17:20:24.643 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 17:20:24.644 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(InventoryManagement.Models.LoginModel) on controller InventoryManagement.Controllers.AuthController (InventoryManagement).
+2025-03-28 17:20:24.646 +05:30 [INF] Generated JWT for user: adminuser
+2025-03-28 17:20:24.647 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-03-28 17:20:24.647 +05:30 [INF] Executed action InventoryManagement.Controllers.AuthController.Login (InventoryManagement) in 2.9009ms
+2025-03-28 17:20:24.647 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 17:20:24.648 +05:30 [INF] Completed POST request for /api/auth/login
+2025-03-28 17:20:24.648 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/auth/login - 200 null application/json; charset=utf-8 9.3251ms
+2025-03-28 17:20:48.357 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/products - application/json 69
+2025-03-28 17:20:48.357 +05:30 [INF] CORS policy execution failed.
+2025-03-28 17:20:48.357 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 17:20:48.362 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-03-28 17:20:48.363 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-03-28 17:20:48.363 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/products - 401 0 null 6.801ms
+2025-03-28 17:21:43.602 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/products - application/json 69
+2025-03-28 17:21:43.602 +05:30 [INF] CORS policy execution failed.
+2025-03-28 17:21:43.602 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 17:21:43.647 +05:30 [INF] Handling POST request for /api/products
+2025-03-28 17:21:43.647 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.AddProduct (InventoryManagement)'
+2025-03-28 17:21:43.653 +05:30 [INF] Route matched with {action = "AddProduct", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddProduct(InventoryManagement.Models.Product) on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-28 17:21:43.661 +05:30 [INF] Received request to add a new product: car.
+2025-03-28 17:21:43.662 +05:30 [INF] Adding new product with Name: car.
+2025-03-28 17:21:43.664 +05:30 [INF] Adding new product with Name: car.
+2025-03-28 17:21:43.666 +05:30 [INF] Product with ID 4 added successfully.
+2025-03-28 17:21:43.667 +05:30 [INF] Product with ID 4 added successfully.
+2025-03-28 17:21:43.667 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Int32'.
+2025-03-28 17:21:43.669 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.AddProduct (InventoryManagement) in 15.4148ms
+2025-03-28 17:21:43.669 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.AddProduct (InventoryManagement)'
+2025-03-28 17:21:43.670 +05:30 [INF] Completed POST request for /api/products
+2025-03-28 17:21:43.670 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/products - 200 null application/json; charset=utf-8 68.944ms
+2025-03-28 17:21:59.736 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/products - null null
+2025-03-28 17:21:59.740 +05:30 [INF] Handling GET request for /api/products
+2025-03-28 17:21:59.740 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-28 17:21:59.743 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-28 17:21:59.746 +05:30 [INF] Received request to get all products.
+2025-03-28 17:21:59.748 +05:30 [INF] Fetching all products.
+2025-03-28 17:21:59.751 +05:30 [INF] Fetching all products.
+2025-03-28 17:21:59.754 +05:30 [INF] Fetched 4 products.
+2025-03-28 17:21:59.756 +05:30 [INF] Successfully retrieved 4 products.
+2025-03-28 17:21:59.757 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-28 17:21:59.758 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 14.7559ms
+2025-03-28 17:21:59.758 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-28 17:21:59.760 +05:30 [INF] Completed GET request for /api/products
+2025-03-28 17:21:59.760 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/products - 200 null application/json; charset=utf-8 24.3537ms
+2025-03-28 17:22:21.421 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/products - application/json 69
+2025-03-28 17:22:21.421 +05:30 [INF] CORS policy execution failed.
+2025-03-28 17:22:21.421 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 17:22:21.421 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-03-28 17:22:21.421 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-03-28 17:22:21.422 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/products - 401 0 null 0.3996ms
+2025-03-28 17:22:38.473 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/products - application/json 70
+2025-03-28 17:22:38.473 +05:30 [INF] CORS policy execution failed.
+2025-03-28 17:22:38.473 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 17:22:38.482 +05:30 [INF] Handling POST request for /api/products
+2025-03-28 17:22:38.482 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.AddProduct (InventoryManagement)'
+2025-03-28 17:22:38.482 +05:30 [INF] Route matched with {action = "AddProduct", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddProduct(InventoryManagement.Models.Product) on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-28 17:22:38.488 +05:30 [INF] Received request to add a new product: book.
+2025-03-28 17:22:38.492 +05:30 [INF] Adding new product with Name: book.
+2025-03-28 17:22:38.494 +05:30 [INF] Adding new product with Name: book.
+2025-03-28 17:22:38.496 +05:30 [INF] Product with ID 5 added successfully.
+2025-03-28 17:22:38.498 +05:30 [INF] Product with ID 5 added successfully.
+2025-03-28 17:22:38.498 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Int32'.
+2025-03-28 17:22:38.498 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.AddProduct (InventoryManagement) in 13.2129ms
+2025-03-28 17:22:38.498 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.AddProduct (InventoryManagement)'
+2025-03-28 17:22:38.500 +05:30 [INF] Completed POST request for /api/products
+2025-03-28 17:22:38.500 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/products - 200 null application/json; charset=utf-8 27.5303ms
+2025-03-28 17:22:43.235 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/products - null null
+2025-03-28 17:22:43.240 +05:30 [INF] Handling GET request for /api/products
+2025-03-28 17:22:43.240 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-28 17:22:43.240 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-28 17:22:43.243 +05:30 [INF] Received request to get all products.
+2025-03-28 17:22:43.245 +05:30 [INF] Fetching all products.
+2025-03-28 17:22:43.247 +05:30 [INF] Fetching all products.
+2025-03-28 17:22:43.248 +05:30 [INF] Fetched 5 products.
+2025-03-28 17:22:43.250 +05:30 [INF] Successfully retrieved 5 products.
+2025-03-28 17:22:43.250 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-28 17:22:43.250 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 9.7056ms
+2025-03-28 17:22:43.250 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-28 17:22:43.252 +05:30 [INF] Completed GET request for /api/products
+2025-03-28 17:22:43.252 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/products - 200 null application/json; charset=utf-8 17.143ms
+2025-03-28 18:38:36.117 +05:30 [INF] User profile is available. Using 'C:\Users\shubham.rastogi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-03-28 18:38:36.321 +05:30 [INF] Now listening on: http://localhost:7031
+2025-03-28 18:38:36.361 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-03-28 18:38:36.364 +05:30 [INF] Hosting environment: Development
+2025-03-28 18:38:36.366 +05:30 [INF] Content root path: C:\Users\shubham.rastogi\source\repos\InventoryManagement\InventoryManagement
+2025-03-28 18:38:37.268 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/index.html - null null
+2025-03-28 18:38:37.518 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/index.html - 200 null text/html;charset=utf-8 261.0056ms
+2025-03-28 18:38:37.530 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - null null
+2025-03-28 18:38:37.537 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 6.99ms
+2025-03-28 18:38:37.537 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/_vs/browserLink - null null
+2025-03-28 18:38:37.579 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.7239ms
+2025-03-28 18:38:37.644 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - null null
+2025-03-28 18:38:37.658 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.3726ms
+2025-03-28 18:38:54.114 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/products - null null
+2025-03-28 18:38:54.199 +05:30 [INF] Handling GET request for /api/products
+2025-03-28 18:38:54.199 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-28 18:38:54.211 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-28 18:38:54.215 +05:30 [INF] Received request to get all products.
+2025-03-28 18:38:54.218 +05:30 [INF] Fetching all products.
+2025-03-28 18:38:54.221 +05:30 [INF] Fetching all products.
+2025-03-28 18:38:54.223 +05:30 [INF] Fetched 3 products.
+2025-03-28 18:38:54.225 +05:30 [INF] Successfully retrieved 3 products.
+2025-03-28 18:38:54.229 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-28 18:38:54.235 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 21.6819ms
+2025-03-28 18:38:54.235 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-28 18:38:54.237 +05:30 [INF] Completed GET request for /api/products
+2025-03-28 18:38:54.238 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/products - 200 null application/json; charset=utf-8 123.5413ms
+2025-03-28 18:39:14.982 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/products - application/json 70
+2025-03-28 18:39:14.987 +05:30 [INF] CORS policy execution failed.
+2025-03-28 18:39:14.987 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 18:39:15.000 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-03-28 18:39:15.003 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-03-28 18:39:15.004 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/products - 401 0 null 22.1452ms
+2025-03-28 18:39:46.097 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/auth/login - application/json 60
+2025-03-28 18:39:46.100 +05:30 [INF] CORS policy execution failed.
+2025-03-28 18:39:46.101 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 18:39:46.106 +05:30 [INF] Handling POST request for /api/auth/login
+2025-03-28 18:39:46.106 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 18:39:46.109 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(InventoryManagement.Models.LoginModel) on controller InventoryManagement.Controllers.AuthController (InventoryManagement).
+2025-03-28 18:39:46.152 +05:30 [INF] Generated JWT for user: adminuser
+2025-03-28 18:39:46.153 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-03-28 18:39:46.154 +05:30 [INF] Executed action InventoryManagement.Controllers.AuthController.Login (InventoryManagement) in 44.0147ms
+2025-03-28 18:39:46.154 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.AuthController.Login (InventoryManagement)'
+2025-03-28 18:39:46.155 +05:30 [INF] Completed POST request for /api/auth/login
+2025-03-28 18:39:46.155 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/auth/login - 200 null application/json; charset=utf-8 60.8961ms
+2025-03-28 18:40:17.024 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:7031/api/products - application/json 70
+2025-03-28 18:40:17.028 +05:30 [INF] CORS policy execution failed.
+2025-03-28 18:40:17.028 +05:30 [INF] Request origin http://localhost:7031 does not have permission to access the resource.
+2025-03-28 18:40:17.060 +05:30 [INF] Handling POST request for /api/products
+2025-03-28 18:40:17.060 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.AddProduct (InventoryManagement)'
+2025-03-28 18:40:17.063 +05:30 [INF] Route matched with {action = "AddProduct", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddProduct(InventoryManagement.Models.Product) on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-28 18:40:17.070 +05:30 [INF] Received request to add a new product: cahai.
+2025-03-28 18:40:17.073 +05:30 [INF] Adding new product with Name: cahai.
+2025-03-28 18:40:17.076 +05:30 [INF] Adding new product with Name: cahai.
+2025-03-28 18:40:17.078 +05:30 [INF] Product with ID 4 added successfully.
+2025-03-28 18:40:17.080 +05:30 [INF] Product with ID 4 added successfully.
+2025-03-28 18:40:17.080 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Int32'.
+2025-03-28 18:40:17.082 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.AddProduct (InventoryManagement) in 18.2575ms
+2025-03-28 18:40:17.082 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.AddProduct (InventoryManagement)'
+2025-03-28 18:40:17.083 +05:30 [INF] Completed POST request for /api/products
+2025-03-28 18:40:17.084 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:7031/api/products - 200 null application/json; charset=utf-8 59.9813ms
+2025-03-28 18:40:24.249 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:7031/api/products - null null
+2025-03-28 18:40:24.253 +05:30 [INF] Handling GET request for /api/products
+2025-03-28 18:40:24.253 +05:30 [INF] Executing endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-28 18:40:24.253 +05:30 [INF] Route matched with {action = "GetAllProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts() on controller InventoryManagement.Controllers.ProductController (InventoryManagement).
+2025-03-28 18:40:24.257 +05:30 [INF] Received request to get all products.
+2025-03-28 18:40:24.259 +05:30 [INF] Fetching all products.
+2025-03-28 18:40:24.260 +05:30 [INF] Fetching all products.
+2025-03-28 18:40:24.262 +05:30 [INF] Fetched 4 products.
+2025-03-28 18:40:24.263 +05:30 [INF] Successfully retrieved 4 products.
+2025-03-28 18:40:24.263 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[InventoryManagement.Models.Product, InventoryManagement, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-03-28 18:40:24.264 +05:30 [INF] Executed action InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement) in 10.3194ms
+2025-03-28 18:40:24.264 +05:30 [INF] Executed endpoint 'InventoryManagement.Controllers.ProductController.GetAllProducts (InventoryManagement)'
+2025-03-28 18:40:24.265 +05:30 [INF] Completed GET request for /api/products
+2025-03-28 18:40:24.265 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:7031/api/products - 200 null application/json; charset=utf-8 16.8534ms
